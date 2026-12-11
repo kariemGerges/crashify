@@ -21,8 +21,8 @@ export default function PrivacyPolicy() {
                         Privacy Policy
                     </h1>
                     <div className="text-red-100 mt-2 text-sm sm:text-base">
-                        <p>Effective Date: 05/05/2025</p>
-                        <p>Last Updated: 06/11/2025</p>
+                        <p>Effective Date: 18/12/2026</p>
+                        <p>Last Updated: 18/12/2026</p>
                     </div>
                 </div>
             </header>
@@ -30,816 +30,290 @@ export default function PrivacyPolicy() {
             {/* Main Content */}
             <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
                 <div className="space-y-6 sm:space-y-8">
-                    {/* Introduction */}
                     <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
                         <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            1. About This Policy
+                            {"1. About this policy"}
                         </h2>
                         <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
-                            <p>
-                                This Privacy Policy explains how Crashify (&quot;we&quot;,
-                                &quot;us&quot;, &quot;our&quot;) collects, uses, discloses, and
-                                protects personal information in accordance with
-                                the Privacy Act 1988 (Cth) and the Australian
-                                Privacy Principles (APPs).
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4 mt-4">
-                                <p className="font-semibold text-red-400 mb-2">
-                                    Contact Details:
-                                </p>
-                                <p>Crashify ABN: 82676363116</p>
-                                <p>
-                                    Address: 81-83 Campbell St, Surry Hills NSW
-                                    2010, Australia
-                                </p>
-                                <p>Email: info@crashify.com.au</p>
-                                <p>Phone: 0426 000 910</p>
-                            </div>
-                            <p className="mt-4">
-                                We are committed to protecting your privacy and
-                                handling your personal information in a
-                                responsible manner.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Information We Collect */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            2. What Personal Information We Collect
-                        </h2>
-                        <div className="text-gray-300 space-y-4 text-sm sm:text-base">
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Contact Information:
-                                </h3>
-                                <p className="ml-4">
-                                    Full name, email address, mobile phone
-                                    number, business/home address (for onsite
-                                    assessments)
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Vehicle Information:
-                                </h3>
-                                <p className="ml-4">
-                                    Vehicle registration number, VIN, make,
-                                    model, year, and photos (which may
-                                    incidentally contain faces, other license
-                                    plates, or location information)
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Insurance Information:
-                                </h3>
-                                <p className="ml-4">
-                                    Insurance company name, policy number or
-                                    claim reference, insurance value type,
-                                    insurance amount, claim details and incident
-                                    information
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Assessment Information:
-                                </h3>
-                                <p className="ml-4">
-                                    Date and location of incident, description
-                                    of damage, repairer details, assessment
-                                    reports and recommendations, communication
-                                    records
-                                </p>
-                            </div>
-                            <p className="mt-4 text-gray-400 italic">
-                                We do not intentionally collect sensitive
-                                information unless necessary for the assessment
-                                and with your consent.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* How We Collect */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            3. How We Collect Personal Information
-                        </h2>
-                        <div className="text-gray-300 space-y-4 text-sm sm:text-base">
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Directly From You:
-                                </h3>
-                                <p className="ml-4">
-                                    Through our website at crashify.com.au, via
-                                    email, by telephone, through SMS
-                                    communications, and from photos you submit
-                                    for assessment
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    From Third Parties:
-                                </h3>
-                                <p className="ml-4">
-                                    From insurance companies who engage our
-                                    services, from repairers or panel beaters
-                                    (with your consent), from your
-                                    representatives (with appropriate authority)
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Why We Collect */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            4. Why We Collect Personal Information
-                        </h2>
-                        <div className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                            <p className="mb-3">
-                                We collect personal information for the
-                                following primary purposes:
-                            </p>
-                            <p className="ml-4">
-                                To conduct vehicle damage assessments, provide
-                                reports to insurance companies, coordinate
-                                onsite inspections, communicate with you about
-                                your assessment, process and fulfill our
-                                contractual obligations, maintain business
-                                records, comply with legal obligations, and
-                                improve our services.
-                            </p>
-                            <p className="mt-4 text-gray-400">
-                                We will not use or disclose personal information
-                                for purposes other than those for which it was
-                                collected unless you consent or we are required
-                                or authorized by law.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* How We Use */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            5. How We Use Your Personal Information
-                        </h2>
-                        <div className="text-gray-300 space-y-4 text-sm sm:text-base">
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Assessment Services:
-                                </h3>
-                                <p className="ml-4">
-                                    Analyze vehicle damage using AI-powered
-                                    technology, generate assessment reports,
-                                    coordinate onsite inspections, communicate
-                                    assessment results, provide professional
-                                    opinions on repair vs. replacement
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Business Operations:
-                                </h3>
-                                <p className="ml-4">
-                                    Maintain assessment records, process
-                                    payments and invoicing, comply with legal
-                                    requirements, respond to inquiries and
-                                    complaints, improve our services and
-                                    technology
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Communications:
-                                </h3>
-                                <p className="ml-4">
-                                    Send confirmation emails, SMS notifications
-                                    for appointments, assessment updates and
-                                    reports, appointment reminders, responses to
-                                    your questions
-                                </p>
-                            </div>
-                            <p className="mt-4 text-gray-400">
-                                We do not use your personal information for
-                                direct marketing purposes unless you have
-                                consented to receive such communications.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Disclosure */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            6. Disclosure of Personal Information
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>We may disclose your personal information to:</p>
-                            <p className="ml-4">
-                                <span className="font-semibold text-red-400">
-                                    Insurance Companies:
-                                </span>{' '}
-                                The insurer or insurance company that engaged
-                                our services and related entities as directed
-                            </p>
-                            <p className="ml-4">
-                                <span className="font-semibold text-red-400">
-                                    Service Providers:
-                                </span>{' '}
-                                IT service providers, AI technology providers,
-                                SMS and email services, cloud hosting providers,
-                                payment processors
-                            </p>
-                            <p className="ml-4">
-                                <span className="font-semibold text-red-400">
-                                    Repairers:
-                                </span>{' '}
-                                Panel beaters or repair shops (only for onsite
-                                assessment coordination and with your knowledge)
-                            </p>
-                            <p className="ml-4">
-                                <span className="font-semibold text-red-400">
-                                    Professional Advisors:
-                                </span>{' '}
-                                Legal, accounting, or other professional
-                                advisors when necessary
-                            </p>
-                            <p className="ml-4">
-                                <span className="font-semibold text-red-400">
-                                    Law Enforcement/Regulators:
-                                </span>{' '}
-                                Government agencies when required or authorized
-                                by law
-                            </p>
-                            <p className="mt-4 font-semibold text-red-400">
-                                We do not sell, rent, or trade your personal
-                                information to third parties for their marketing
-                                purposes.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Overseas Disclosure - IMPORTANT */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            7. Overseas Disclosure of Personal Information
-                        </h2>
-                        <div className="bg-red-950/50 border-2 border-red-600 rounded-lg p-3 sm:p-4 mb-4">
-                            <p className="font-bold text-red-400 text-sm sm:text-base">
-                                ⚠️ IMPORTANT:
-                            </p>
-                            <p className="text-gray-200 mt-2 text-sm sm:text-base">
-                                Your personal information may be disclosed to,
-                                or stored on servers located in, countries
-                                outside of Australia.
-                            </p>
-                        </div>
-                        <div className="text-gray-300 space-y-4 text-sm sm:text-base">
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Countries Your Data May Be Sent To:
-                                </h3>
-                                <p className="ml-4">
-                                    United States (AI processing, SMS services,
-                                    cloud storage), European Union (workflow
-                                    automation services), and other countries
-                                    where our cloud service providers operate
-                                </p>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Specific Overseas Recipients:
-                                </h3>
-                                <ul className="ml-4 space-y-1">
-                                    <li>
-                                        • Anthropic Inc. (United States) -
-                                        AI-powered photo analysis
-                                    </li>
-                                    <li>
-                                        • Google LLC (United States/Global) -
-                                        email and file storage
-                                    </li>
-                                    <li>
-                                        • Make.com (Czech Republic/EU) -
-                                        workflow automation
-                                    </li>
-                                    <li>
-                                        • Twilio Inc. (United States) - SMS
-                                        services
-                                    </li>
-                                    <li>
-                                        • Vercel Inc. (United States/Global) -
-                                        website hosting
-                                    </li>
-                                </ul>
-                            </div>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Privacy Protections:
-                                </h3>
-                                <p className="ml-4">
-                                    We take reasonable steps to ensure overseas
-                                    recipients handle your personal information
-                                    in a manner consistent with the APPs,
-                                    including using service providers with
-                                    strong privacy policies, entering into
-                                    contracts requiring privacy protection, and
-                                    implementing technical security measures.
-                                </p>
-                            </div>
-                            <div className="bg-black/30 rounded p-3 sm:p-4 mt-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Understanding Your Consent:
-                                </h3>
-                                <p className="text-sm">
-                                    By providing your personal information to
-                                    us, you consent to the disclosure of your
-                                    information to these overseas recipients.
-                                    You acknowledge that Australian Privacy
-                                    Principle 8.1 will not apply to such
-                                    disclosures and you may not be able to seek
-                                    redress under the Privacy Act or in the
-                                    overseas jurisdiction. You have the right to
-                                    refuse consent to overseas disclosure, but
-                                    this may prevent us from providing our
-                                    services to you.
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Data Security */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            8. Data Security
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                We take reasonable steps to protect personal
-                                information from misuse, interference, loss,
-                                unauthorized access, modification, or
-                                disclosure.
-                            </p>
-                            <div>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Security Measures Include:
-                                </h3>
-                                <p className="ml-4">
-                                    Password-protected systems with two-factor
-                                    authentication, encryption of data in
-                                    transit (TLS/SSL), restricted access to
-                                    personal information, secure cloud storage
-                                    with reputable providers, regular security
-                                    updates and monitoring, staff training on
-                                    privacy obligations, and secure deletion
-                                    procedures
-                                </p>
-                            </div>
-                            <p className="text-gray-400 italic mt-4">
-                                No method of electronic transmission or storage
-                                is 100% secure. While we implement reasonable
-                                security measures, we cannot guarantee absolute
-                                security.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Data Quality */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            9. Data Quality and Accuracy
-                        </h2>
-                        <div className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                            <p className="mb-3">
-                                We take reasonable steps to ensure personal
-                                information we collect, use, or disclose is
-                                accurate, complete, and up-to-date.
-                            </p>
-                            <p className="ml-4">
-                                You can help by providing accurate information
-                                when submitting assessments, notifying us
-                                promptly of any changes to your details, and
-                                reviewing information we send you for accuracy.
-                            </p>
-                            <p className="mt-3">
-                                If you believe any information we hold about you
-                                is inaccurate, incomplete, or out of date,
-                                please contact us and we will take reasonable
-                                steps to correct it.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Data Retention */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            10. Data Retention
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                We retain personal information for as long as
-                                necessary to fulfill the purposes for which it
-                                was collected, unless a longer retention period
-                                is required or permitted by law.
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Retention Periods:
-                                </h3>
-                                <ul className="ml-4 space-y-1">
-                                    <li>
-                                        • Assessment records: 7 years from
-                                        assessment date
-                                    </li>
-                                    <li>
-                                        • Photos: 7 years from assessment date
-                                    </li>
-                                    <li>
-                                        • Email communications: 7 years from
-                                        date sent
-                                    </li>
-                                    <li>
-                                        • SMS records: 1 year from date sent
-                                    </li>
-                                    <li>
-                                        • Financial records: 7 years (Australian
-                                        tax law requirement)
-                                    </li>
-                                </ul>
-                            </div>
-                            <p className="text-gray-400">
-                                The 7-year retention period is required by
-                                Australian Taxation Office record-keeping
-                                requirements and because insurance claims may be
-                                disputed for many years.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Access Rights */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            11. Access to Your Personal Information
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                Under APP 12, you have the right to request
-                                access to personal information we hold about
-                                you.
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    To Request Access:
-                                </h3>
-                                <ol className="ml-4 space-y-1">
-                                    <li>
-                                        1. Email info@crashify.com.au with
-                                        subject &quot;Privacy Access Request&quot;
-                                    </li>
-                                    <li>
-                                        2. Provide sufficient details to
-                                        identify you (name, assessment number,
-                                        date)
-                                    </li>
-                                    <li>
-                                        3. Specify what information you wish to
-                                        access
-                                    </li>
-                                </ol>
-                            </div>
-                            <p>
-                                We will respond to your request within 30 days.
-                            </p>
-                            <p className="text-gray-400 text-sm">
-                                We do not charge for making an access request,
-                                but may charge a reasonable fee for the cost of
-                                providing access to large volumes of
-                                information. We will advise you of any fees
-                                before processing your request.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Correction Rights */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            12. Correction of Personal Information
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                Under APP 13, you have the right to request
-                                correction of personal information we hold about
-                                you if it is inaccurate, out of date,
-                                incomplete, irrelevant, or misleading.
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    To Request Correction:
-                                </h3>
-                                <ol className="ml-4 space-y-1">
-                                    <li>
-                                        1. Email info@crashify.com.au with
-                                        subject &quot;Privacy Correction Request&quot;
-                                    </li>
-                                    <li>
-                                        2. Specify what information is incorrect
-                                    </li>
-                                    <li>3. Provide correct information</li>
-                                </ol>
-                            </div>
-                            <p>
-                                We will respond within 30 days and take
-                                reasonable steps to correct the information.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Deletion Rights */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            13. Deletion of Personal Information
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                You may request deletion of your personal
-                                information, subject to legal retention
-                                requirements.
-                            </p>
-                            <p>
-                                To request deletion, email info@crashify.com.au
-                                with subject &quot;Privacy Deletion Request&quot;
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Understanding Deletion Limitations:
-                                </h3>
-                                <ul className="ml-4 space-y-1 text-sm">
-                                    <li>
-                                        • We must retain records for 7 years
-                                        under Australian tax law
-                                    </li>
-                                    <li>
-                                        • Insurance claims may require records
-                                        for future disputes
-                                    </li>
-                                    <li>
-                                        • We cannot delete information already
-                                        provided to insurers
-                                    </li>
-                                    <li>
-                                        • Some information may be retained in
-                                        de-identified form
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Electronic Communications */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            14. Electronic Communications (Email & SMS)
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                By providing your email address and/or mobile
-                                number, you consent to receive electronic
-                                communications from us related to your
-                                assessment, including email confirmations,
-                                assessment reports, SMS notifications for
-                                appointments, and SMS reminders.
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Opt-Out Rights:
-                                </h3>
-                                <p className="ml-4">
-                                    You can opt out of SMS notifications at any
-                                    time by replying &quot;STOP&quot; to any SMS from us
-                                    or emailing info@crashify.com.au requesting
-                                    SMS opt-out. Note: We may still need to
-                                    contact you via email or phone for essential
-                                    assessment-related communications.
-                                </p>
-                            </div>
-                            <p className="text-gray-400">
-                                Our electronic communications comply with the
-                                Spam Act 2003. We do not send marketing
-                                communications unless you have opted in to
-                                receive them.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Cookies */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            15. Cookies and Website Tracking
-                        </h2>
-                        <div className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                            <p className="mb-3">
-                                Our website (crashify.com.au) may use cookies
-                                and similar technologies to ensure website
-                                functionality, remember your preferences, and
-                                analyze website usage.
-                            </p>
-                            <p className="ml-4">
-                                You can control cookies through your browser
-                                settings, though refusing cookies may affect
-                                website functionality.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Children's Privacy */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            16. Children&apos;s Privacy
-                        </h2>
-                        <div className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                            <p>
-                                Our services are not directed at children under
-                                18. We do not knowingly collect personal
-                                information from children.
-                            </p>
-                            <p className="mt-3">
-                                If you believe we have collected information
-                                from a child, please contact us immediately.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Data Breaches */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            17. Notifiable Data Breaches
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                We have procedures in place to detect, respond
-                                to, and notify you of data breaches in
-                                accordance with the Notifiable Data Breaches
-                                (NDB) scheme.
-                            </p>
-                            <p className="ml-4">
-                                If a data breach occurs that is likely to result
-                                in serious harm to you, we will notify the
-                                Office of the Australian Information
-                                Commissioner (OAIC) and affected individuals as
-                                soon as practicable, provide information about
-                                the breach and steps you can take, and take
-                                steps to remediate and prevent future breaches.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Complaints */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            18. Complaints Process
-                        </h2>
-                        <div className="text-gray-300 space-y-3 text-sm sm:text-base">
-                            <p>
-                                If you believe we have breached the Privacy Act
-                                or APPs, you have the right to make a complaint.
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Step 1 - Contact Us:
-                                </h3>
-                                <p className="ml-4 mb-3">
-                                    Email info@crashify.com.au with subject
-                                    &quot;Privacy Complaint&quot; and include your contact
-                                    details, details of the alleged breach, and
-                                    any supporting information.
-                                </p>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Step 2 - We Will Investigate:
-                                </h3>
-                                <p className="ml-4 mb-3">
-                                    We will acknowledge your complaint within 7
-                                    days, investigate thoroughly, and respond
-                                    within 30 days with our findings.
-                                </p>
-                                <h3 className="font-semibold text-red-400 mb-2">
-                                    Step 3 - If Not Satisfied:
-                                </h3>
-                                <p className="ml-4">
-                                    Lodge a complaint with the Office of the
-                                    Australian Information Commissioner (OAIC)
-                                </p>
-                                <ul className="ml-8 mt-2 space-y-1">
-                                    <li>• Phone: 1300 363 992</li>
-                                    <li>• Email: enquiries@oaic.gov.au</li>
-                                    <li>• Website: www.oaic.gov.au</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </section>
-
-                    {/* Changes to Policy */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            19. Changes to This Privacy Policy
-                        </h2>
-                        <div className="text-gray-300 leading-relaxed text-sm sm:text-base">
-                            <p className="mb-3">
-                                We may update this Privacy Policy from time to
-                                time to reflect changes in our practices,
-                                technology, legal requirements, or other
-                                factors.
-                            </p>
-                            <p className="ml-4">
-                                When we update, we will update the &quot;Last
-                                Updated&quot; date at the top of this policy. For
-                                material changes, we will notify you via email
-                                or prominent notice on our website. The current
-                                version will always be available at
-                                crashify.com.au/privacy
-                            </p>
-                            <p className="mt-3 text-gray-400">
-                                Your continued use of our services after changes
-                                indicates your acceptance of the updated Privacy
-                                Policy.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Contact Information */}
-                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
-                            20. Contact Information
-                        </h2>
-                        <div className="text-gray-300 text-sm sm:text-base">
-                            <p className="mb-3">
-                                For privacy-related inquiries, requests, or
-                                complaints:
-                            </p>
-                            <div className="bg-black/30 rounded p-3 sm:p-4">
-                                <p className="font-semibold">
-                                    Crashify Pty Ltd
-                                </p>
-                                <p>ABN: 82676363116</p>
-                                <p>Privacy Officer: Fady Tadros</p>
-                                <p>Email: info@crashify.com.au</p>
-                                <p>Phone: 0426 000 910</p>
-                                <p>
-                                    Address: 81-83 Campbell St, Surry Hills NSW
-                                    2010
-                                </p>
-                            </div>
-                            <p className="mt-3 text-gray-400">
-                                We are committed to protecting your privacy and
-                                will respond to all inquiries promptly and
-                                professionally.
-                            </p>
-                        </div>
-                    </section>
-
-                    {/* Acknowledgment */}
-                    <section className="bg-red-950/50 rounded-lg p-4 sm:p-6 border-2 border-red-600">
-                        <h2 className="text-xl sm:text-2xl font-semibold text-red-400 mb-3 sm:mb-4">
-                            21. Acknowledgment
-                        </h2>
-                        <div className="text-gray-200 space-y-2 text-sm sm:text-base">
-                            <p className="font-semibold mb-3">
-                                By using our services, you acknowledge that you
-                                have read, understood, and agree to this Privacy
-                                Policy, including:
-                            </p>
+                            <p>{"Crashify Pty Ltd (ABN 82 676 363 116) (\"Crashify\", \"we\", \"us\") provides independent motor vehicle assessment services to insurers, claims managers, fleet operators, self-insured organisations and other assessing firms."}</p>
+                            <p>{"This policy explains how we collect, use, store and disclose personal information. It applies to:"}</p>
                             <ul className="ml-4 space-y-2">
-                                <li>
-                                    ✓ Collection of your personal information as
-                                    described
-                                </li>
-                                <li>
-                                    ✓ Use of your information for assessment
-                                    purposes
-                                </li>
-                                <li>
-                                    ✓ Disclosure to insurers and service
-                                    providers
-                                </li>
-                                <li>
-                                    ✓ Overseas transfer of information to US and
-                                    EU
-                                </li>
-                                <li>
-                                    ✓ AI-powered processing of your photos and
-                                    data
-                                </li>
-                                <li>
-                                    ✓ Electronic communications (email and SMS)
-                                </li>
-                                <li>
-                                    ✓ 7-year retention of assessment records
-                                </li>
+                                <li>{"• our clients and their staff;"}</li>
+                                <li>{"• vehicle owners, drivers, claimants and third parties involved in a claim we assess;"}</li>
+                                <li>{"• repairers, suppliers and their staff;"}</li>
+                                <li>{"• visitors to www.crashify.com.au; and"}</li>
+                                <li>{"• people who apply to work with us."}</li>
                             </ul>
-                            <p className="mt-4 font-semibold text-red-300">
-                                If you do not agree, please do not use our
-                                services or provide your personal information to
-                                us.
+                            <p>{"We handle personal information in line with the Australian Privacy Principles (APPs) in the Privacy Act 1988 (Cth)."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"2. Personal information we collect"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Clients and their staff:"}</span>{' '}
+                                {"Name, role, organisation, email, phone, billing details"}
                             </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Vehicle owners, drivers, claimants and third parties:"}</span>{' '}
+                                {"Name; contact details; vehicle details (registration, VIN, make, model, year, odometer); claim number; incident date, location and description; photos and videos of the vehicle; policy excess; whether the owner is an individual or a business and its GST status; repair quotes and invoices"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Repairers and suppliers:"}</span>{' '}
+                                {"Business name, contact names, email, phone, address, quotes, invoices"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Website visitors:"}</span>{' '}
+                                {"Information you enter in our forms or our chat assistant; technical information collected through cookies (see our Cookie Policy)"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Job applicants:"}</span>{' '}
+                                {"Information in your application, such as qualifications, work history and referees"}
+                            </p>
+                            <p className="mt-4 text-gray-400 italic">{"We do not intentionally collect sensitive information. If a claim file contains health information (for example, an injury mentioned in an incident description), we use it only as needed for the assessment and do not record it in our reports unless our client requires it."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"3. How we collect personal information"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We collect personal information:"}</p>
+                            <ul className="ml-4 space-y-2">
+                                <li>{"• from our clients, who instruct us to assess a claim and supply the claim details, photos and documents;"}</li>
+                                <li>{"• from repairers, who supply quotes, photos, supplementary requests and invoices;"}</li>
+                                <li>{"• directly from you, when you contact us, use our website or attend an inspection;"}</li>
+                                <li>{"• from public and commercial sources, such as vehicle valuation guides, market listings and salvage valuers; and"}</li>
+                                <li>{"• through our website, using cookies and similar tools."}</li>
+                            </ul>
+                            <p>{"When we receive your information from our client rather than from you, our client is generally responsible for telling you that your information will be shared with an assessor. Where it is practical, we also make this policy available to you."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"4. Why we collect, use and disclose personal information"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We use personal information to:"}</p>
+                            <ul className="ml-4 space-y-2">
+                                <li>{"• assess vehicle damage, repair costs, market value and total loss;"}</li>
+                                <li>{"• review repair quotes, supplementary requests and invoices;"}</li>
+                                <li>{"• prepare reports and repair authorities for our clients;"}</li>
+                                <li>{"• communicate with clients, repairers, vehicle owners and salvage buyers about a claim;"}</li>
+                                <li>{"• book inspections, including by phone call or text message from our business mobile;"}</li>
+                                <li>{"• invoice and receive payment;"}</li>
+                                <li>{"• meet legal, regulatory and professional obligations, including written-off vehicle register requirements;"}</li>
+                                <li>{"• respond to complaints and disputes; and"}</li>
+                                <li>{"• measure and improve the quality of our assessments."}</li>
+                            </ul>
+                            <p className="mt-4 font-semibold text-red-400">{"We do not sell personal information. We do not use claim information for marketing."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"5. How we use AI software"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We use AI software to help our assessors. A qualified motor vehicle assessor is responsible for every report and every estimate we release."}</p>
+                            <h3 className="font-semibold text-red-400 mb-2">{"What the software does"}</h3>
+                            <ul className="ml-4 space-y-2">
+                                <li>{"• drafts descriptions of the damage visible in photos;"}</li>
+                                <li>{"• prepares photo-based repair estimates for selected clients, by agreement;"}</li>
+                                <li>{"• reads request emails and repair quotes to enter claim details into our assessment platform;"}</li>
+                                <li>{"• helps draft wording for documents and correspondence; and"}</li>
+                                <li>{"• answers general questions in the chat assistant on our website."}</li>
+                            </ul>
+                            <h3 className="font-semibold text-red-400 mb-2">{"What the assessor does"}</h3>
+                            <p>{"A qualified Crashify assessor reviews and corrects every damage description, sets every labour time and makes every assessment decision. The assessor reviews every report before release. No decision about a claim is made by software alone."}</p>
+                            <h3 className="font-semibold text-red-400 mb-2">{"Photo-based estimates"}</h3>
+                            <p>{"A photo-based estimate is prepared by AI software from the photos supplied. A qualified assessor reviews and approves each estimate before release, and the review is recorded on the estimate. Each estimate states that AI software assisted in preparing it. A photo-based estimate is an estimate, not an assessment."}</p>
+                            <h3 className="font-semibold text-red-400 mb-2">{"Information the software uses"}</h3>
+                            <p>{"The software may use vehicle details, photos, claim descriptions and repair quotes. Before photos are used for a photo-based estimate, we remove names, contact details and policy details. For other uses, we limit what the software receives to what the task needs, and we remove names, addresses and contact details where we reasonably can."}</p>
+                            <p>{"Our AI provider processes this information outside Australia (see sections 7 and 8)."}</p>
+                            <h3 className="font-semibold text-red-400 mb-2">{"Website chat assistant"}</h3>
+                            <p>{"The chat assistant on our website is automated. It answers general questions only. Please do not enter claim or personal details in the chat. For a specific claim, contact us using the details in section 15."}</p>
+                            <p>{"If you would like to know whether AI software was used on an assessment involving your information, contact us using the details in section 15."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"6. Who we disclose personal information to"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We may disclose personal information to:"}</p>
+                            <ul className="ml-4 space-y-2">
+                                <li>{"• the client that instructed us, and other parties to the claim it authorises (for example, the vehicle owner, the repairer or the client's legal advisers);"}</li>
+                                <li>{"• repairers, for quoting and repair authority;"}</li>
+                                <li>{"• salvage buyers and valuers, for total loss and salvage pricing;"}</li>
+                                <li>{"• other assessing firms, where we assess work for them as a subcontractor, or where they carry out an onsite inspection for us;"}</li>
+                                <li>{"• service providers who help us operate (listed in section 7);"}</li>
+                                <li>{"• our professional advisers and insurers; and"}</li>
+                                <li>{"• government bodies, regulators, courts and police, where the law requires or permits it, including road transport authorities for written-off vehicle notifications."}</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"7. Service providers and where information is processed"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Assessment platform:"}</span>{' '}
+                                {"Claims, photos, quotes, reports. Processed in Australia. Its AI functions use our AI software provider (below)."}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Email and document storage:"}</span>{' '}
+                                {"Email, documents and claim records. Processed in Australia."}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Accounting software:"}</span>{' '}
+                                {"Accounts. Processed in Australia."}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"AI software provider:"}</span>{' '}
+                                {"Photo-based estimates, drafting of damage descriptions, claim entry, drafting, and the website chat assistant. Processed in the United States and other countries."}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Website hosting:"}</span>{' '}
+                                {"Hosting www.crashify.com.au. Processed in the United States and other countries."}
+                            </p>
+                            <p className="mt-4">{"These providers handle information under their own terms and privacy policies. A current list of our service providers is available on request, using the contact details in section 15."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"8. Disclosure outside Australia"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"Some of the providers in section 7 store or process information outside Australia, mainly in the United States. We limit what we send overseas to what the service needs, and we remove identifying details before AI processing as described in section 5."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"9. How we protect personal information"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We protect personal information with:"}</p>
+                            <ul className="ml-4 space-y-2">
+                                <li>{"• multi-factor authentication on our Microsoft 365 business accounts;"}</li>
+                                <li>{"• encryption in transit, provided by the services we use;"}</li>
+                                <li>{"• access limited to the people who need it for their role;"}</li>
+                                <li>{"• weekly backups of our claim records; and"}</li>
+                                <li>{"• a review of the services we use at least once a year."}</li>
+                            </ul>
+                            <p>{"No system is completely secure. If a data breach is likely to result in serious harm, we will tell the affected individuals and the Office of the Australian Information Commissioner."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"10. How long we keep information"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Assessment reports, claim photos and claim documents:"}</span>{' '}
+                                {"7 years after the claim closes, or longer where a client agreement requires it"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Emails about a claim:"}</span>{' '}
+                                {"7 years after the claim closes"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Financial records:"}</span>{' '}
+                                {"7 years, as required by tax law"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Website enquiries that do not become work:"}</span>{' '}
+                                {"2 years"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Website chat messages:"}</span>{' '}
+                                {"We do not keep them"}
+                            </p>
+                            <p className="ml-4">
+                                <span className="font-semibold text-red-400">{"Job applications:"}</span>{' '}
+                                {"12 months after the role is filled"}
+                            </p>
+                            <p className="mt-4">{"After that, we delete or de-identify the information and keep a log of the deletion."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"11. Access and correction"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"You can ask for access to the personal information we hold about you, or ask us to correct it. Contact us using the details in section 15. We will respond within 30 days. If we refuse a request, we will tell you why and how to complain."}</p>
+                            <p>{"Where the information relates to a claim, we may need to involve our client, because the claim file belongs to them."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"12. Marketing and text messages"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We may contact businesses about our services using their published business contact details. Every marketing email includes a way to opt out. We do not use claim information for marketing."}</p>
+                            <p>{"We may call or text a vehicle owner from our business mobile to book or confirm an inspection. We do not send marketing text messages."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"13. Our website and cookies"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"Our website uses cookies. You can block or delete cookies in your browser settings. Our Cookie Policy explains the cookies we use."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"14. Complaints"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"If you have a concern about how we handle your personal information:"}</p>
+                            <ul className="ml-4 space-y-2">
+                                <li>{"• email complaints@crashify.com.au with the subject \"Privacy complaint\";"}</li>
+                                <li>{"• we will acknowledge your complaint within 7 days; and"}</li>
+                                <li>{"• we will investigate and respond in writing within 30 days."}</li>
+                            </ul>
+                            <p>{"If you are not satisfied with our response, you can contact the Office of the Australian Information Commissioner (OAIC) at www.oaic.gov.au or on 1300 363 992."}</p>
+                            <p>{"If your complaint is about an insurance claim decision, you may also be able to complain to the insurer and to the Australian Financial Complaints Authority (AFCA)."}</p>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"15. Contact us"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <div className="bg-black/30 rounded p-3 sm:p-4 mt-4">
+                                <p>{"Privacy Officer: Fady Tadros"}</p>
+                                <p>{"Crashify Pty Ltd, ABN 82 676 363 116"}</p>
+                                <p>{"Level 1, 63-73 Ann Street, Surry Hills NSW 2010"}</p>
+                                <p>{"Email: info@crashify.com.au"}</p>
+                                <p>{"Phone: 1300 655 106"}</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section className="bg-zinc-900 rounded-lg p-4 sm:p-6 border border-red-900">
+                        <h2 className="text-xl sm:text-2xl font-semibold text-red-500 mb-3 sm:mb-4">
+                            {"16. Changes to this policy"}
+                        </h2>
+                        <div className="text-gray-300 leading-relaxed space-y-3 text-sm sm:text-base">
+                            <p>{"We review this policy at least once a year and whenever our services or providers change. The current version is always on our website, with its effective date at the top."}</p>
                         </div>
                     </section>
                 </div>
