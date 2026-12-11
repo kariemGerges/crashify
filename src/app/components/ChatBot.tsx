@@ -13,7 +13,7 @@ type Message = {
 export default function ChatBot() {
     const [isOpen, setIsOpen] = useState(false);
     const [messages, setMessages] = useState<Message[]>([
-        { id: 1, text: 'Hi! How can I help you today?', sender: 'ai' },
+        { id: 1, text: "Hi, I'm Crashify's automated assistant. I can answer general questions about our services. Please do not enter claim or personal details in this chat, including claim numbers, registration numbers, names, addresses or phone numbers. For a specific claim, email info@crashify.com.au or call 1300 655 106.", sender: 'ai' },
     ]);
     const [hasNewMessage, setHasNewMessage] = useState(false);
     const [input, setInput] = useState('');
