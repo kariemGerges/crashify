@@ -2,79 +2,99 @@
 export default function TermsOfServicePage() {
     const sections = [
         {
-            title: 'Introduction and Acceptance',
+            title: "About these terms",
             content:
-                'These Terms and Conditions govern your use of vehicle damage assessment services provided by Crashify ABN 82676363116. By submitting an assessment request, using our website, or engaging our services, you agree to be bound by these Terms. These Terms should be read together with our Privacy Policy, which is incorporated by reference.',
+                "1.1 These terms apply when Crashify Pty Ltd (ABN 82 676 363 116) (\"Crashify\", \"we\", \"us\") provides assessment services to a client.\n1.2 If Crashify and the client have agreed other terms in writing, including written terms of engagement or a fee schedule issued to that client, those terms prevail over these terms where they differ.\n1.3 When Crashify works as a subcontractor for another assessing firm, that firm's terms, report format and instructions apply to the work, and these terms apply between Crashify and that firm.\n1.4 By instructing us, the client accepts these terms.",
         },
         {
-            title: 'Services Provided',
+            title: "Definitions",
             content:
-                'Crashify provides desktop assessments (photo-based analysis), onsite assessments (physical vehicle inspections), AI-powered damage analysis, professional assessment reports, repair vs. replacement recommendations, and cost estimates. Our assessment process includes receipt of vehicle information and photos, automated AI analysis of damage, professional review by qualified assessor, generation of comprehensive assessment report, and delivery of report to Client.',
+                "Client means the organisation that instructs Crashify, including an insurer, underwriting agency, claims manager, third-party administrator, fleet operator, self-insured organisation or assessing firm.\nComplete information means everything we need to start an assessment, including the claim details, the repair quote where one is required, and photos that meet the standard in clause 4.3.\nBusiness day means Monday to Friday, excluding public holidays in the state or territory where the assessment is carried out.\nAssessment report (or report) means any assessment report, repair authority, valuation, review or opinion we provide.\nPhoto-based estimate means a repair cost estimate prepared by AI software from the photos supplied, then reviewed and approved by a qualified assessor before release, before a repairer's quote is assessed.",
         },
         {
-            title: 'AI-Assisted Assessments',
+            title: "Services",
             content:
-                'Our services utilize AI technology to analyze vehicle damage. All AI analysis is reviewed and verified by a qualified assessor, and final assessments are made by a human professional. AI is a tool to enhance, not replace, human expertise.',
+                "3.1 We provide: desktop assessments from photos and documents; onsite inspections; total loss and market value assessments, including written-off vehicle register (WOVR) lodgement in the relevant state or territory when the client instructs; third party fair and reasonable assessments; supplementary assessments; post-repair and rectification inspections; photo-based estimates, by agreement; review and sign-off of AI-generated damage reports and estimates; and expert reports, on separate terms.\n3.2 We assess passenger vehicles, prestige and exotic vehicles, heavy vehicles, heavy plant and agricultural machinery, caravans and motorcycles.\n3.3 Desktop assessments and onsite inspections are available Australia-wide. Crashify's own assessors carry out onsite inspections in Victoria. In other states and territories, we inspect through subcontract assessors, by agreement and quoted per location.\n3.4 The scope and fees of each service are as set out in our fee schedule or written quote.",
         },
         {
-            title: 'Client Obligations',
+            title: "Instructions and information",
             content:
-                'You must provide accurate and complete vehicle information, clear well-lit photos of all damage (minimum 10, maximum 20 per vehicle), correct contact details, and truthful incident descriptions. You represent that you have authority to request the assessment and have obtained necessary consents from vehicle owners.',
+                "4.1 The client must give us accurate instructions, including the type of assessment required and any limits on our authority.\n4.2 The client warrants that it has the right to give us the information it provides, and that it has given any notices and obtained any consents needed for us to use that information for the assessment, including from the vehicle owner and driver.\n4.3 For desktop assessments, photos must clearly show the whole vehicle (all four corners), the build plate or VIN, the odometer, and each damaged area in overview and close-up. There is no maximum number of photos.\n4.4 We may ask for more information or recommend an onsite inspection if the information supplied does not support a reliable desktop assessment.",
         },
         {
-            title: 'Fees and Payment',
+            title: "Turnaround",
             content:
-                'Desktop assessments: Payment due within 7 days of invoice. Onsite assessments: Payment due within 14 days of invoice. All fees are in Australian Dollars (AUD) and exclude GST. Late payments may incur interest at 10% per annum. Cancellation fees apply: onsite assessments cancelled with less than 24 hours notice incur 100% of quoted fee.',
+                "5.1 Our target times are: desktop assessments, including total loss desktop and supplementary assessments, 2 business days from receiving complete information; third party fair and reasonable assessments, 3 business days from receiving complete information; and onsite assessments, 2 business days from the inspection.\n5.2 Time spent waiting on information or access from the client, the repairer, the vehicle owner or another party is not counted.\n5.3 48-hour guarantee. We deliver desktop reports within 2 business days of receiving complete information, and onsite reports within 2 business days of the inspection. The guarantee does not cover third party fair and reasonable assessments, expert reports, time excluded under clause 5.2, or delays caused by the client, the repairer, the vehicle not being available, or events outside our reasonable control.\n5.4 All other times are targets only, unless agreed otherwise in writing.",
         },
         {
-            title: 'Turnaround Times',
+            title: "Use of AI software",
             content:
-                'Desktop assessments: 24-48 hours from receipt of all information. Onsite assessments: Report within 24 hours of inspection. We make reasonable efforts to meet turnaround times but are not liable for delays caused by insufficient information, technical issues, force majeure events, or high volume periods.',
+                "6.1 We use AI software to draft damage descriptions and to prepare photo-based estimates.\n6.2 A qualified Crashify assessor reviews and corrects every damage description, makes every assessment decision, and reviews and approves every report and every photo-based estimate before release.\n6.3 A photo-based estimate is prepared by AI software from the photos supplied. It is an estimate, not an assessment. It reflects only the damage visible in the photos.\n6.4 Each photo-based estimate states that AI software assisted in preparing it and records the assessor's review. The client must not remove or alter that statement.\n6.5 Before the client relies on a photo-based estimate in any decision on a claim, the client must tell the person affected by that decision that AI software assisted in preparing the estimate and that a qualified assessor reviewed it.\n6.6 The client is responsible for telling its own customers and claimants that their claim information may be given to an assessor that uses AI software, including processing outside Australia, as described in our Privacy Policy.\n6.7 The client is responsible for disclosing its own AI tools, and those of its other suppliers, to its customers and claimants.\n6.8 We do not use AI software to draft any part of an expert report prepared for a court or tribunal.\n6.9 Our Privacy Policy explains how AI software uses personal information.",
         },
         {
-            title: 'Assessment Reports',
+            title: "Reports",
             content:
-                'Our reports include vehicle identification details, description of damage, damaged components, severity ratings, repair vs. replacement recommendations, estimated repair costs and labor hours, and safety concerns. Cost estimates are approximate and may vary. Hidden damage may not be visible in photos, and final repair costs may differ from estimates.',
+                "7.1 Our reports are prepared for the client's assessment of the claim named in the report.\n7.2 The client may share a report with the vehicle owner, the repairer, its legal and professional advisers, and any party involved in resolving the claim.\n7.3 Reports must not be altered. A report may not be used for any purpose other than the claim it relates to without our written consent.\n7.4 Repair cost estimates are based on the information available at the time of assessment. Further damage found during repair is dealt with as a supplementary assessment.\n7.5 Our reports state our professional assessment. Decisions on cover, liability and settlement remain with the client.",
         },
         {
-            title: 'Report Ownership and Use',
+            title: "Fees and payment",
             content:
-                "Reports are provided for the Client's internal use and remain the intellectual property of Crashify. Reports may be shared with insurers, vehicle owners, and repairers as necessary for claims processing. Reports must not be altered, edited, modified, or used for purposes other than insurance claims assessment.",
+                "8.1 Fees are as set out in our fee schedule or written quote, in Australian dollars, and exclude GST unless stated.\n8.2 Invoices are payable within 14 days of the invoice date, unless agreed otherwise in writing.\n8.3 Travel, heavy vehicle and other charges apply as set out in our fee schedule. Onsite inspections outside Victoria are quoted per location.\n8.4 If an assessment is cancelled after we have started work, the full fee applies. If an onsite inspection is cancelled with less than 24 hours' notice, the full fee applies.\n8.5 We may charge interest on overdue amounts at 10% per year, calculated daily.",
         },
         {
-            title: 'Privacy and Data Protection',
+            title: "Privacy and data",
             content:
-                'Personal information is collected, used, and disclosed in accordance with our Privacy Policy. By using our services, you consent to collection of personal information, processing of photos using AI technology, storage of data on cloud servers (including overseas), disclosure to third-party service providers, and electronic communications.',
+                "9.1 We handle personal information in accordance with our Privacy Policy, which forms part of these terms.\n9.2 Our Privacy Policy lists our main service providers and where they process information.\n9.3 Each party will notify the other promptly if it becomes aware of a data breach affecting information shared under these terms.",
         },
         {
-            title: 'Intellectual Property',
+            title: "Confidentiality",
             content:
-                'All intellectual property rights in assessment reports, methodologies, AI algorithms and technology, website content and design, business processes, and Crashify branding remain with Crashify. By submitting photos and information, you grant Crashify a non-exclusive license to use, reproduce, and analyze submissions for assessment purposes.',
+                "10.1 Each party will keep the other's confidential information confidential and use it only for the services.\n10.2 This does not apply to information that is public, or where disclosure is required by law or made to professional advisers or service providers who are bound by confidentiality.",
         },
         {
-            title: 'Limitation of Liability',
+            title: "Intellectual property and AI training",
             content:
-                'To the maximum extent permitted by law, our total liability for any claim is limited to the fees paid for the specific assessment. We are not liable for consequential, indirect, or special damages, loss of profits or business, decisions made by insurers based on our reports, or hidden damage not visible in photos. Nothing in these Terms excludes rights under Australian Consumer Law.',
+                "11.1 Crashify owns its methods, rules, rates, instructions, templates, software, report formats and branding. They are confidential.\n11.2 The client must not copy, reproduce or reverse-engineer them, or allow anyone else to.\n11.3 The client must not use our reports, estimates, assessment outcomes or data, or pass them to any other party, to train or improve any AI system.\n11.4 The client receives a licence to use each report for the purposes in clause 7.\n11.5 The client grants Crashify a non-exclusive licence to use the information it supplies to provide the services, and to use de-identified data to measure and improve the quality of our assessments.",
         },
         {
-            title: 'Confidentiality',
+            title: "Liability",
             content:
-                'Both parties agree to keep confidential any information disclosed during the engagement, including assessment reports, insurance policy details, claim information, business processes, and pricing terms. Confidential information may be disclosed to the extent required by law, to professional advisors under confidentiality obligations, or to service providers necessary for performing services.',
+                "12.1 Nothing in these terms excludes rights under the Australian Consumer Law that cannot be excluded.\n12.2 To the extent permitted by law, Crashify's total liability for any claim relating to an assessment is limited to the fees paid or payable for that assessment.\n12.3 To the extent permitted by law, Crashify is not liable for indirect or consequential loss, loss of profit, or loss arising from the client's decisions on cover, liability or settlement.\n12.4 Crashify is not liable for damage that could not reasonably be seen from the photos or at the inspection.",
         },
         {
-            title: 'Termination',
+            title: "Client indemnity",
             content:
-                "You may terminate individual assessment requests at any time (cancellation fees apply) or ongoing service agreements with 30 days' written notice. We may terminate immediately if you breach these Terms and fail to remedy within 14 days, fail to pay undisputed invoices within 60 days, or engage in fraudulent or unlawful conduct.",
+                "13.1 The client indemnifies Crashify against claims by third parties arising from: (a) the client not holding a notice or consent it warrants under clause 4.2; (b) the client not meeting clause 6.4, 6.5 or 6.6; (c) inaccurate or incomplete information supplied by the client; or (d) use of a report contrary to clause 7 or clause 11.",
         },
         {
-            title: 'Dispute Resolution',
+            title: "Insurance",
             content:
-                'Before commencing legal proceedings, parties agree to notify the other party in writing of the dispute and meet to negotiate in good faith for 30 days. If negotiations fail, parties agree to attempt mediation. During dispute resolution, both parties must continue to perform their obligations under these Terms.',
+                "Crashify holds professional indemnity insurance. Details are available to clients on request.",
         },
         {
-            title: 'Governing Law',
+            title: "Independence",
             content:
-                'These Terms are governed by the laws of New South Wales, Australia. Both parties submit to the exclusive jurisdiction of courts in New South Wales. These Terms, together with the Privacy Policy, constitute the entire agreement between the parties.',
+                "We assess each claim independently and on its evidence. We will tell the client if we have a conflict of interest in a claim.",
+        },
+        {
+            title: "Disputes",
+            content:
+                "16.1 A party with a dispute must give written notice to the other.\n16.2 The parties will try to resolve it in good faith within 20 business days of the notice.\n16.3 If it is not resolved, either party may refer it to mediation administered by the Resolution Institute in Sydney before starting court proceedings, except for urgent relief.\n16.4 Each party will continue to perform its obligations during a dispute.",
+        },
+        {
+            title: "Ending the relationship",
+            content:
+                "17.1 Either party may end an ongoing arrangement with 30 days' written notice.\n17.2 Either party may end it immediately by written notice if the other breaches these terms and does not fix the breach within 14 days of being asked to.\n17.3 We may stop work on new instructions if undisputed invoices remain unpaid 30 days after their due date.\n17.4 Fees for work completed before termination remain payable. Clauses 6.4 to 6.6, 7.3, 10, 11, 12 and 13 continue after the relationship ends.",
+        },
+        {
+            title: "Changes to these terms",
+            content:
+                "We may update these terms. We will give existing clients 30 days' written notice of changes that affect them. The current version is always on our website.",
+        },
+        {
+            title: "General",
+            content:
+                "19.1 These terms are governed by the law of New South Wales, and the parties submit to the courts of New South Wales.\n19.2 If any clause is invalid, the rest of these terms continue to apply.\n19.3 A failure to enforce a clause is not a waiver.",
         },
     ];
 
@@ -110,22 +130,20 @@ export default function TermsOfServicePage() {
                     <div className="relative bg-zinc-900 rounded-2xl shadow-2xl p-6 sm:p-8 border border-zinc-800">
                         <div className="mb-4">
                             <span className="inline-block px-3 py-1 bg-red-600 text-white text-xs font-semibold rounded-full mb-4">
-                                EFFECTIVE DATE: 05/05/2025
+                                EFFECTIVE DATE: 18/12/2026
                             </span>
                         </div>
                         <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
                             Please Read Carefully Before Using Our Services
                         </h2>
                         <p className="text-gray-300 leading-relaxed text-base sm:text-lg mb-4">
-                            These Terms and Conditions govern your use of
-                            vehicle damage assessment services provided by{' '}
-                            <span className="text-red-500">Crashify</span>.
+                            These terms apply when{' '}
+                            <span className="text-red-500">Crashify</span> Pty
+                            Ltd provides assessment services to a client.
                         </p>
                         <p className="text-gray-300 leading-relaxed text-base sm:text-lg">
-                            By submitting an assessment request, using our
-                            website, or engaging our services, you agree to be
-                            bound by these Terms. If you do not agree to these
-                            Terms,{' '}
+                            By instructing us, the client accepts these terms.
+                            If you do not agree to these terms,{' '}
                             <span className="text-red-500 font-semibold">
                                 do not use our services
                             </span>
@@ -150,11 +168,11 @@ export default function TermsOfServicePage() {
                         <div className="grid sm:grid-cols-2 gap-4 text-sm">
                             <div className="bg-black p-4 rounded-lg border border-zinc-800">
                                 <span className="text-red-500 font-semibold">
-                                    Assessment:
+                                    Assessment Report:
                                 </span>{' '}
                                 <span className="text-gray-400">
-                                    Vehicle damage assessment service including
-                                    photo analysis and professional reporting
+                                    Any assessment report, repair authority,
+                                    valuation, review or opinion we provide
                                 </span>
                             </div>
                             <div className="bg-black p-4 rounded-lg border border-zinc-800">
@@ -162,27 +180,31 @@ export default function TermsOfServicePage() {
                                     Client:
                                 </span>{' '}
                                 <span className="text-gray-400">
-                                    The party engaging Crashify&apos;s services
-                                    (typically an insurance company)
+                                    The organisation that instructs Crashify,
+                                    such as an insurer, claims manager, fleet
+                                    operator or assessing firm
                                 </span>
                             </div>
                             <div className="bg-black p-4 rounded-lg border border-zinc-800">
                                 <span className="text-red-500 font-semibold">
-                                    AI Technology:
+                                    Business day:
                                 </span>{' '}
                                 <span className="text-gray-400">
-                                    Artificial intelligence systems used to
-                                    analyze photos and assist in damage
-                                    assessment
+                                    Monday to Friday, excluding public holidays
+                                    in the state or territory where the
+                                    assessment is carried out
                                 </span>
                             </div>
                             <div className="bg-black p-4 rounded-lg border border-zinc-800">
                                 <span className="text-red-500 font-semibold">
-                                    Assessment Report:
+                                    Photo-based estimate:
                                 </span>{' '}
                                 <span className="text-gray-400">
-                                    Written report detailing vehicle damage and
-                                    repair recommendations
+                                    A repair cost estimate prepared by AI
+                                    software from the photos supplied, then
+                                    reviewed and approved by a qualified
+                                    assessor before release. An estimate is not
+                                    an assessment
                                 </span>
                             </div>
                         </div>
@@ -251,7 +273,7 @@ export default function TermsOfServicePage() {
                                     <span className="text-red-500 mt-1">✓</span>
                                     <span>
                                         You have authority to agree on behalf of
-                                        your organization (if applicable)
+                                        your organisation (if applicable)
                                     </span>
                                 </li>
                                 <li className="flex items-start gap-2">
@@ -339,8 +361,8 @@ export default function TermsOfServicePage() {
                                 Address
                             </div>
                             <div className="text-white text-sm sm:text-base">
-                                81-83 Campbell St, Surry Hills, NSW 2010,
-                                Australia
+                                Level 1, 63-73 Ann Street, Surry Hills NSW
+                                2010
                             </div>
                         </div>
                     </div>
@@ -351,13 +373,13 @@ export default function TermsOfServicePage() {
                     <p className="text-gray-600 text-xs sm:text-sm">
                         Effective Date:{' '}
                         <span className="text-red-600 font-medium">
-                            05th May 2025
+                            18 December 2026
                         </span>
                     </p>
                     <p className="text-gray-600 text-xs sm:text-sm">
                         Last Updated:{' '}
                         <span className="text-red-600 font-medium">
-                            06th November 2025
+                            18 December 2026
                         </span>
                     </p>
                     <p className="text-gray-600 text-xs sm:text-sm mt-2">
