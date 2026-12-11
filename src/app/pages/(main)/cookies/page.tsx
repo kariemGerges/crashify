@@ -6,52 +6,52 @@ export default function CookiesPolicyPage() {
         {
             title: 'What Are Cookies?',
             content:
-                'Cookies are small text files that are placed on your device when you visit our website. They help us provide you with a better experience by remembering your preferences, analyzing how you use our site, and ensuring our services function properly.',
+                'Cookies are small text files a website stores in your browser. Similar technologies include local storage and tracking pixels. In this policy, "cookies" covers all of them.',
         },
         {
             title: 'Types of Cookies We Use',
             content:
-                'We use several types of cookies on our website: Essential cookies that are necessary for the website to function properly, Performance cookies that help us understand how visitors interact with our website, Functional cookies that remember your preferences and choices, and Analytics cookies that help us improve our services by collecting anonymous usage data.',
+                'Our public pages set no cookies. We use only strictly necessary cookies, and only on our staff sign-in page. We do not use analytics, functional, performance or advertising cookies.',
         },
         {
             title: 'Essential Cookies',
             content:
-                'These cookies are strictly necessary for the operation of our website. They enable core functionality such as security, network management, and accessibility. Without these cookies, services you have requested cannot be provided. These cookies do not store any personally identifiable information.',
+                'Our staff sign-in page sets two security cookies: one keeps a staff member signed in, and one protects the sign-in form from misuse. Public visitors do not normally use this page.',
         },
         {
             title: 'Performance and Analytics Cookies',
             content:
-                "We use analytics cookies to understand how visitors interact with our website. This helps us improve our site's functionality and user experience. These cookies collect information about which pages you visit most often, error messages you receive, and how you navigate through the site. All information collected is aggregated and anonymous.",
+                'We do not use analytics or performance cookies. We do not track visits with cookies.',
         },
         {
             title: 'Functional Cookies',
             content:
-                'Functional cookies allow our website to remember choices you make, such as your language preference, region, or username. These cookies provide enhanced, personalized features and help improve your experience on our site. The information these cookies collect may be anonymized and they cannot track your browsing activity on other websites.',
+                'We do not use functional cookies. Our chat assistant stores no cookies, and we do not keep chat messages.',
         },
         {
             title: 'Third-Party Cookies',
             content:
-                'We may use trusted third-party services that place cookies on your device to help us analyze website usage and improve our services. These third parties have their own privacy policies and cookie policies. We ensure all third-party partners comply with Australian privacy laws and data protection standards.',
+                'Our website host may set cookies needed for security. No one sets cookies through our website for advertising or tracking.',
         },
         {
             title: 'How Long Do Cookies Last?',
             content:
-                "Session cookies are temporary and are deleted when you close your browser. Persistent cookies remain on your device for a set period or until you delete them. The duration varies depending on the cookie's purpose, ranging from a few hours to several years for preference settings.",
+                'Our sign-in cookies last up to 2 hours, or until the staff member signs out.',
         },
         {
             title: 'Managing Your Cookie Preferences',
             content:
-                'You can control and manage cookies through your browser settings. Most browsers allow you to refuse or accept cookies, delete existing cookies, and set preferences for certain websites. Please note that disabling certain cookies may affect the functionality of our website and limit your ability to use some features.',
+                'You can block or delete cookies in your browser settings. Blocking them does not affect our public pages, but it may stop the staff sign-in working.',
         },
         {
             title: 'Cookie Consent',
             content:
-                'By continuing to use our website, you consent to our use of cookies as described in this policy. When you first visit our site, you will see a cookie banner allowing you to accept or customize your cookie preferences. You can change your preferences at any time through your browser settings or by contacting us.',
+                'Because we use only strictly necessary cookies, we do not show a consent banner. If we add any other cookies, we will ask for your consent first and update this policy.',
         },
         {
             title: 'Updates to This Policy',
             content:
-                'We may update this Cookie Policy from time to time to reflect changes in technology, legislation, or our business practices. Any changes will be posted on this page with an updated revision date. We encourage you to review this policy periodically to stay informed about how we use cookies.',
+                'We review this policy with our Privacy Policy at least once a year, and whenever we add or remove a cookie or service. The date at the bottom of this page shows the current version.',
         },
     ];
 
@@ -59,26 +59,26 @@ export default function CookiesPolicyPage() {
         {
             name: 'Essential',
             icon: '🔒',
-            description: 'Required for site functionality',
+            description: 'Security and staff sign-in',
             status: 'Always Active',
         },
         {
             name: 'Analytics',
             icon: '📊',
-            description: 'Help us improve our services',
-            status: 'Optional',
+            description: 'Not used on this website',
+            status: 'Not Used',
         },
         {
             name: 'Functional',
             icon: '⚙️',
-            description: 'Remember your preferences',
-            status: 'Optional',
+            description: 'Not used on this website',
+            status: 'Not Used',
         },
         {
             name: 'Performance',
             icon: '⚡',
-            description: 'Optimize site performance',
-            status: 'Optional',
+            description: 'Not used on this website',
+            status: 'Not Used',
         },
     ];
 
@@ -114,10 +114,9 @@ export default function CookiesPolicyPage() {
                             <span className="text-red-500">
                                 Crashify Pty Ltd
                             </span>{' '}
-                            uses cookies and similar technologies to recognize
-                            you when you visit our website. It explains what
-                            these technologies are, why we use them, and your
-                            rights to control our use of them.
+                            (ABN 82 676 363 116) uses cookies on
+                            www.crashify.com.au. It forms part of our Privacy
+                            Policy.
                         </p>
                     </div>
                 </div>
@@ -290,7 +289,7 @@ export default function CookiesPolicyPage() {
                                 </div>
                             </a>
                             <a
-                                href="tel:+61426000910"
+                                href="tel:1300655106"
                                 className="flex items-center gap-3 bg-black p-4 rounded-lg border border-zinc-800 hover:border-red-600 transition-all duration-300 group"
                             >
                                 <svg
@@ -305,7 +304,7 @@ export default function CookiesPolicyPage() {
                                         Phone
                                     </div>
                                     <div className="text-white font-medium">
-                                        +61 426000910
+                                        1300 655 106
                                     </div>
                                 </div>
                             </a>
@@ -318,7 +317,7 @@ export default function CookiesPolicyPage() {
                     <p className="text-gray-600 text-sm">
                         Last updated:{' '}
                         <span className="text-red-600 font-medium">
-                            24th October 2025
+                            18/12/2026
                         </span>
                     </p>
                     <p className="text-gray-600 text-sm mt-2">
