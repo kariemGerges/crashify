@@ -60,11 +60,11 @@ export default function Footer() {
     const certifications = [
         {
             src: '/AU.png',
-            alt: 'AU logo',
+            alt: 'ANZIIF 2026 Australian Insurance Industry Awards finalist badge',
         },
         {
             src: '/UAC.jpg',
-            alt: 'UAC logo',
+            alt: 'Underwriting Agencies Council Business Service Member logo',
         },
     ];
 
@@ -179,7 +179,7 @@ export default function Footer() {
                 {/* Certifications */}
                 <div className="border-t border-gray-800/50 pt-8 sm:pt-10 mb-8 sm:mb-10">
                     <p className="text-gray-500 text-xs sm:text-sm uppercase tracking-wider mb-4 sm:mb-6 text-center md:text-left">
-                        Certified & Accredited
+                        Memberships and recognition
                     </p>
                     <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 sm:gap-8">
                         {certifications.map(cert => (

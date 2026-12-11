@@ -6,13 +6,13 @@ import StatCard from '@/app/components/HomePage/animated-stats-cards';
 const certifications = [
     {
         src: '/AU.png',
-        alt: 'AU logo',
+        alt: 'ANZIIF 2026 Australian Insurance Industry Awards finalist badge',
         width: 730,
         height: 730,
     },
     {
         src: '/UAC.jpg',
-        alt: 'UAC logo',
+        alt: 'Underwriting Agencies Council Business Service Member logo',
         width: 874,
         height: 543,
     },
@@ -33,7 +33,10 @@ export default function CrashifyHero() {
                     <div className="inline-block mb-3 sm:mb-4">
                         <span className="inline-block px-4 py-1.5 sm:px-5 sm:py-2 bg-red-600/20 border border-red-500/40 rounded-full backdrop-blur-sm">
                             <span className="text-red-400 text-xs sm:text-sm font-semibold uppercase tracking-wider">
-                                48-Hour Guarantee
+                                48-Hour Guarantee{' '}
+                                <span className="text-[10px] sm:text-xs font-normal normal-case tracking-normal opacity-80">
+                                    T&amp;Cs apply
+                                </span>
                             </span>
                         </span>
                     </div>
@@ -192,8 +195,10 @@ export default function CrashifyHero() {
                     <div className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
                         <p className="text-white text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed sm:leading-loose font-light max-w-3xl mx-auto">
                             Crashify transforms the traditional vehicle
-                            assessment process with smart AI automation and
-                            professional coordination. Our streamlined booking
+                            assessment process. AI software drafts damage
+                            descriptions and prepares photo-based estimates,
+                            and a qualified assessor reviews every report.
+                            Our streamlined booking
                             system eliminates delays, reduces administrative
                             overhead, and ensures consistent 48-hour report
                             delivery. No more chasing quotes, managing
@@ -204,7 +209,7 @@ export default function CrashifyHero() {
                     {/* Certified & Accredited */}
                     <div className="px-4 sm:px-6">
                         <p className="text-gray-500 text-xs sm:text-sm uppercase tracking-wider mb-6 sm:mb-8">
-                            Certified & Accredited
+                            Memberships and recognition
                         </p>
                         <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-12 md:gap-16">
                             {certifications.map(cert => (

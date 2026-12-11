@@ -1,7 +1,7 @@
 
 'use client';
 import { useState } from 'react';
-import { Book, BellRing, Sparkles } from 'lucide-react';
+import { Book, Sparkles } from 'lucide-react';
 
 
 export default function ContactPage() {
@@ -36,7 +36,7 @@ export default function ContactPage() {
                 body: JSON.stringify(form),
             });
             if (!res.ok) throw new Error('Failed to send message');
-            setStatus('✅ Message sent successfully!');
+            setStatus('✅ Thanks. Your message has been sent.');
             setForm({
                 FirstName: '',
                 LastName: '',
@@ -88,10 +88,10 @@ export default function ContactPage() {
                         <div className="mt-4 space-y-2 text-blue-100">
                             <p className="font-semibold">Business Hours:</p>
                             <p className="text-sm">
-                                Monday - Friday: 7:00am - 6:00pm AEST
+                                Monday - Friday: 7:00am - 6:00pm Sydney time
                             </p>
                             <p className="text-sm">
-                                Saturday: 7:00am - 3:00pm AEST
+                                Saturday: 7:00am - 3:00pm Sydney time
                             </p>
                             <p className="text-sm">Sunday: Closed</p>
                         </div>
@@ -115,12 +115,8 @@ export default function ContactPage() {
                         </a>
                         <div className="mt-4 text-sky-100 space-y-2">
                             <p className="text-sm">
-                                We respond to all emails within 24 hours during
-                                business days.
-                            </p>
-                            <p className="text-sm">
-                                For after-hours inquiries, we&#39;ll get back to
-                                you first thing the next business morning.
+                                We reply to emails and enquiries within one
+                                business day.
                             </p>
                         </div>
                     </div>
@@ -143,15 +139,7 @@ export default function ContactPage() {
                                     <span className="text-xl text-red-300">
                                         <Book />
                                     </span>
-                                    <span>Immediate booking confirmation</span>
-                                </li>
-                                <li className="flex items-center gap-2">
-                                    <span className="text-xl text-red-300">
-                                        <BellRing />
-                                    </span>
-                                    <span>
-                                        Automatic notifications to all parties
-                                    </span>
+                                    <span>We confirm within one business day</span>
                                 </li>
                                 <li className="flex items-center gap-2">
                                     <span className="text-xl text-red-300">
@@ -193,8 +181,7 @@ export default function ContactPage() {
                             SEND US A MESSAGE
                         </h2>
                         <p className="text-gray-400">
-                            Fill out the form below and we&apos;ll respond
-                            within one business day.
+                            Fill out the form below.
                         </p>
                     </div>
 
@@ -439,6 +426,19 @@ export default function ContactPage() {
                                 ></div>
                             </div>
 
+                            <p className="text-sm text-gray-400">
+                                Please do not include claim or personal details
+                                in this form. We use your details to reply to
+                                your enquiry. See our{' '}
+                                <a
+                                    href="/pages/privacy"
+                                    className="underline hover:text-white"
+                                >
+                                    Privacy Policy
+                                </a>
+                                .
+                            </p>
+
                             {/* Submit Button */}
                             <button
                                 type="submit"
@@ -477,6 +477,57 @@ export default function ContactPage() {
                                 {status}
                             </div>
                         )}
+                    </div>
+                </div>
+
+                {/* Complaints */}
+                <div className="bg-gradient-to-b from-gray-800 via-black to-gray-800 rounded-2xl p-8 shadow-2xl border border-red-600 mt-12">
+                    <h3 className="text-3xl font-bold text-white mb-4">
+                        COMPLAINTS
+                    </h3>
+                    <div className="space-y-4 text-gray-300">
+                        <p>
+                            If you are unhappy with our service, tell us. Email{' '}
+                            <a href="mailto:complaints@crashify.com.au" className="text-white font-semibold hover:text-sky-200">
+                                complaints@crashify.com.au
+                            </a>{' '}
+                            or call{' '}
+                            <a href="tel:1300655106" className="text-white font-semibold hover:text-sky-200">
+                                1300 655 106
+                            </a>
+                            . Please include your name, your contact details
+                            and what went wrong.
+                        </p>
+                        <p className="font-semibold text-white">
+                            What happens next
+                        </p>
+                        <p>
+                            We acknowledge your complaint within one business
+                            day. We investigate and reply in writing within 30
+                            days. If we need more time, we tell you why and
+                            when to expect our reply.
+                        </p>
+                        <p className="font-semibold text-white">
+                            Insurance claim decisions
+                        </p>
+                        <p>
+                            Crashify assesses vehicle damage for insurers and
+                            other clients. Decisions on cover, liability and
+                            settlement are made by them. If your complaint is
+                            about a claim decision, contact your insurer first.
+                            You may also be able to complain to the Australian
+                            Financial Complaints Authority (AFCA).
+                        </p>
+                        <p className="font-semibold text-white">
+                            Privacy complaints
+                        </p>
+                        <p>
+                            See section 14 of our{' '}
+                            <a href="/pages/privacy" className="text-white font-semibold hover:text-sky-200">
+                                Privacy Policy
+                            </a>
+                            .
+                        </p>
                     </div>
                 </div>
             </div>

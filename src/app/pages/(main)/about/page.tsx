@@ -32,11 +32,11 @@ export default function CrashifyAbout() {
         {
             icon: Camera,
             title: 'Comprehensive Damage Assessment',
-            desc: 'Thorough on-site evaluations with detailed photography, precise measurements, and comprehensive reporting for accurate cost estimates.',
+            desc: 'Our qualified assessors evaluate vehicle damage onsite or from photos and documents. Each report includes photos, a line-by-line review of adjustments and a repair cost assessment.',
             features: [
                 'Rapid preliminary assessments',
                 'High-resolution digital documentation',
-                'Immediate report delivery',
+                '48-hour report delivery guarantee (T&Cs apply)',
             ],
             color: 'from-blue-500 to-cyan-500',
             delay: '0',
@@ -44,11 +44,11 @@ export default function CrashifyAbout() {
         {
             icon: MapPin,
             title: 'Rapid FNOL Response',
-            desc: 'Fast-track your first notification of loss with priority scheduling and expedited reporting to reduce claim cycle times.',
+            desc: 'By arrangement with claims administrators. We schedule the assessment quickly, collect the documents and deliver an initial report within 48 hours.',
             features: [
                 'Qualified professional assessors',
                 'Comprehensive on-location inspections',
-                'Immediate results and clarity',
+                'Initial report within 48 hours',
             ],
             color: 'from-sky-500 to-pink-500',
             delay: '100',
@@ -56,10 +56,10 @@ export default function CrashifyAbout() {
         {
             icon: Scale,
             title: 'On-Site Inspections',
-            desc: 'Our qualified assessors conduct immediate on-location inspections, eliminating delays and providing clarity for time-sensitive cases.',
+            desc: 'Our qualified assessors inspect vehicles onsite Australia-wide when a claim needs a physical inspection.',
             features: [
                 'Expert valuation services',
-                'Settlement management',
+                'Onsite inspections Australia-wide',
                 'Fair and defensible outcomes',
             ],
             color: 'from-orange-500 to-red-500',
@@ -68,7 +68,7 @@ export default function CrashifyAbout() {
         {
             icon: CheckCircle,
             title: 'Total Loss Evaluation',
-            desc: 'Expert valuation and settlement management services that ensure fair and defensible outcomes for all parties involved.',
+            desc: 'We assess repair cost against market value and report the pre-accident value and salvage value.',
             features: [
                 'Quality assurance inspections',
                 'Regulatory compliance',
@@ -80,11 +80,11 @@ export default function CrashifyAbout() {
         {
             icon: FileText,
             title: 'Quality Assurance Inspections',
-            desc: 'End-of-lease and post-repair verification conducted in strict compliance with Australian Standards and regulatory requirements.',
+            desc: 'End-of-lease inspections, rectification inspections for insured vehicles and post-repair inspections (PRI) for third party vehicles.',
             features: [
-                'Legal process support',
-                'Full compliance assurance',
-                'Expert testimony services',
+                'Rectification scope where needed',
+                'Repair checked against the repair authority',
+                'Expert reports, by agreement',
             ],
             color: 'from-indigo-500 to-blue-500',
             delay: '400',
@@ -92,10 +92,10 @@ export default function CrashifyAbout() {
         {
             icon: Shield,
             title: 'WOVR Management',
-            desc: 'Complete handling of Written-Off Vehicle Register submissions with proper documentation and regulatory compliance.',
+            desc: 'We lodge written-off vehicle notices in the relevant state or territory when you instruct, with the total loss report.',
             features: [
                 'Comprehensive total loss reports',
-                'WOVR submission handling',
+                'WOVR lodgement when you instruct',
                 'Regulatory compliance',
             ],
             color: 'from-yellow-500 to-orange-500',
@@ -106,13 +106,13 @@ export default function CrashifyAbout() {
     const certifications = [
         {
             src: '/AU.png',
-            alt: 'AU logo',
+            alt: 'ANZIIF 2026 Australian Insurance Industry Awards finalist badge',
             width: 730,
             height: 730,
         },
         {
             src: '/UAC.jpg',
-            alt: 'UAC logo',
+            alt: 'Underwriting Agencies Council Business Service Member logo',
             width: 874,
             height: 543,
         },
@@ -196,40 +196,36 @@ export default function CrashifyAbout() {
                                     <Zap className="w-6 h-6" />
                                 </div>
                                 <h2 className="text-3xl font-bold">
-                                    Revolutionary AI Technology
+                                    Who We Are
                                 </h2>
                             </div>
 
                             <p className="text-lg text-slate-300 leading-relaxed mb-6">
-                                Crashify is a professional vehicle assessment
-                                firm serving insurance companies, fleet
-                                managers, and assessing firms across Australia.
-                                We&apos;ve built a streamlined booking and
-                                coordination system that eliminates the
-                                administrative burden of traditional assessment
-                                scheduling while maintaining the highest
-                                standards of professional evaluation.
+                                Crashify Pty Ltd is an independent motor vehicle
+                                assessing business. We work for insurers,
+                                underwriting agencies, claims managers, fleet
+                                operators and other assessing firms. Our office
+                                is in Sydney. We assess from the desk and
+                                inspect onsite Australia-wide.
                             </p>
 
                             <p className="text-lg text-slate-300 leading-relaxed">
-                                Our network of qualified assessors conducts
-                                thorough on-site inspections using
-                                industry-standard methodologies, delivering
-                                comprehensive reports within guaranteed
-                                timeframes. By combining smart booking
-                                automation with experienced human expertise, we
-                                provide the reliability and accuracy the
-                                insurance industry demands.
+                                A qualified assessor makes every assessment
+                                decision, and every adjustment to a repair quote
+                                carries a recorded reason. We follow each
+                                client&apos;s written instructions and report
+                                format, and we tell the client if we have a
+                                conflict of interest in a claim.
                             </p>
 
                             <div className="mt-8 p-6 bg-gradient-to-r from-gray-200/10 to-gray-700/10 rounded-2xl border border-red-700/20">
                                 <p className="text-lg text-slate-200 font-medium">
                                     🇦🇺 Proudly serving clients across Australia
                                     with accurate and timely assessments. From
-                                    total loss reporting to instant damage
-                                    quoting and valuation, we offer
-                                    comprehensive services tailored to meet your
-                                    specific needs.
+                                    total loss reports and market valuations to
+                                    photo-based estimates reviewed by an
+                                    assessor, we tailor our services to your
+                                    needs.
                                 </p>
                             </div>
                         </div>
@@ -318,8 +314,8 @@ export default function CrashifyAbout() {
                         Crashify Compliance Framework
                     </h2>
                     <p className="text-center text-slate-400 text-xl mb-16">
-                        Ensuring strict compliance with all regulatory
-                        requirements and industry standards
+                        How our process supports our clients&apos;
+                        obligations
                     </p>
 
                     <div className="max-w-6xl mx-auto space-y-8">
@@ -334,12 +330,10 @@ export default function CrashifyAbout() {
                                 </h3>
                             </div>
                             <p className="text-lg text-slate-300 leading-relaxed">
-                                Our internal frameworks ensure strict compliance
-                                with all relevant regulatory requirements,
-                                industry standards, and best practices. We
-                                maintain comprehensive systems to meet our
-                                obligations across multiple regulatory
-                                frameworks.
+                                Our clients work under insurance codes and
+                                regulations. Our process supports their
+                                obligations, with set response times and clear
+                                records.
                             </p>
                         </div>
 
@@ -350,23 +344,19 @@ export default function CrashifyAbout() {
                                     <Scale className="w-6 h-6" />
                                 </div>
                                 <h3 className="text-2xl font-bold">
-                                    Regulatory Frameworks & Standards
+                                    Working with Insurers
                                 </h3>
                             </div>
-                            <div className="grid md:grid-cols-2 gap-4 mb-6">
+                            <div className="grid md:grid-cols-2 gap-4">
                                 <div className="p-4 bg-white/5 rounded-xl border border-white/10">
                                     <div className="flex items-start gap-3">
                                         <CheckCircle className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
                                         <div>
                                             <h4 className="font-semibold text-slate-200 mb-1">
-                                                General Insurance Code of
-                                                Practice (GICOP)
+                                                General Insurance Code of Practice and ASIC RG 271
                                             </h4>
                                             <p className="text-sm text-slate-400">
-                                                Full adherence to all
-                                                enforceable provisions ensuring
-                                                ethical conduct and fair
-                                                treatment of all parties
+                                                Our process supports our clients&apos; obligations, including recorded reasons and set response times.
                                             </p>
                                         </div>
                                     </div>
@@ -376,108 +366,14 @@ export default function CrashifyAbout() {
                                         <CheckCircle className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
                                         <div>
                                             <h4 className="font-semibold text-slate-200 mb-1">
-                                                RG271 Internal Dispute
-                                                Regulation
+                                                Supplier Due Diligence
                                             </h4>
                                             <p className="text-sm text-slate-400">
-                                                Compliant internal dispute
-                                                resolution procedures and
-                                                processes
+                                                We answer clients&apos; supplier due-diligence questions on information security and business continuity.
                                             </p>
                                         </div>
                                     </div>
                                 </div>
-                                <div className="p-4 bg-white/5 rounded-xl border border-white/10">
-                                    <div className="flex items-start gap-3">
-                                        <CheckCircle className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
-                                        <div>
-                                            <h4 className="font-semibold text-slate-200 mb-1">
-                                                RG267 Oversight of AFCA
-                                            </h4>
-                                            <p className="text-sm text-slate-400">
-                                                Full compliance with Australian
-                                                Financial Complaints Authority
-                                                oversight requirements
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="p-4 bg-white/5 rounded-xl border border-white/10">
-                                    <div className="flex items-start gap-3">
-                                        <CheckCircle className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
-                                        <div>
-                                            <h4 className="font-semibold text-slate-200 mb-1">
-                                                WOVR (Written-Off Vehicle
-                                                Register)
-                                            </h4>
-                                            <p className="text-sm text-slate-400">
-                                                Proper management and lodgement
-                                                of statutory write-off
-                                                notifications within required
-                                                timeframes
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="p-4 bg-white/5 rounded-xl border border-white/10">
-                                    <div className="flex items-start gap-3">
-                                        <CheckCircle className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
-                                        <div>
-                                            <h4 className="font-semibold text-slate-200 mb-1">
-                                                WOHVR (Written-Off Heavy Vehicle
-                                                Register)
-                                            </h4>
-                                            <p className="text-sm text-slate-400">
-                                                Compliance with heavy vehicle
-                                                write-off registration and
-                                                reporting requirements
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="p-4 bg-white/5 rounded-xl border border-white/10">
-                                    <div className="flex items-start gap-3">
-                                        <CheckCircle className="w-5 h-5 text-green-400 mt-1 flex-shrink-0" />
-                                        <div>
-                                            <h4 className="font-semibold text-slate-200 mb-1">
-                                                Contractual Requirements
-                                            </h4>
-                                            <p className="text-sm text-slate-400">
-                                                Strict adherence to all
-                                                contractual obligations with
-                                                insurers, clients, and
-                                                stakeholders
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="p-6 bg-gradient-to-r from-blue-500/10 to-indigo-500/10 rounded-xl border border-blue-500/20">
-                                <h4 className="font-semibold text-slate-200 mb-3 flex items-center gap-2">
-                                    <Award className="w-5 h-5 text-blue-400" />
-                                    APRA Prudential Standards
-                                </h4>
-                                <p className="text-sm text-slate-300 mb-3">
-                                    Compliance with relevant prudential
-                                    standards including:
-                                </p>
-                                <ul className="space-y-2 text-sm text-slate-400 ml-6 list-disc">
-                                    <li>
-                                        Outsourcing arrangements and third-party
-                                        management
-                                    </li>
-                                    <li>
-                                        Information security and data protection
-                                        protocols
-                                    </li>
-                                    <li>
-                                        Business continuity planning and
-                                        disaster recovery
-                                    </li>
-                                    <li>
-                                        Risk management frameworks and controls
-                                    </li>
-                                </ul>
                             </div>
                         </div>
 
@@ -499,29 +395,12 @@ export default function CrashifyAbout() {
                                         Transparency in Technology Use
                                     </h4>
                                     <p className="text-slate-300 mb-3">
-                                        Crashify utilizes AI technology as a
-                                        professional assistance tool in the
-                                        report generation process. This
-                                        technology assists our qualified
-                                        assessors in:
+                                        AI software helps our assessors with two
+                                        tasks:
                                     </p>
                                     <ul className="space-y-2 text-slate-400 ml-6 list-disc">
-                                        <li>
-                                            Structuring and formatting
-                                            assessment reports
-                                        </li>
-                                        <li>
-                                            Ensuring comprehensive coverage of
-                                            all relevant damage points
-                                        </li>
-                                        <li>
-                                            Maintaining consistency in technical
-                                            terminology and report quality
-                                        </li>
-                                        <li>
-                                            Improving clarity and readability of
-                                            technical findings
-                                        </li>
+                                        <li>Drafting damage descriptions</li>
+                                        <li>Preparing photo-based estimates</li>
                                     </ul>
                                 </div>
 
@@ -535,37 +414,25 @@ export default function CrashifyAbout() {
                                         <li className="flex items-start gap-2">
                                             <CheckCircle className="w-4 h-4 text-green-400 mt-1 flex-shrink-0" />
                                             <span>
-                                                All reports remain subject to
-                                                thorough human review and
-                                                approval by qualified assessors
+                                                A qualified assessor reviews and corrects every damage description
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-2">
                                             <CheckCircle className="w-4 h-4 text-green-400 mt-1 flex-shrink-0" />
                                             <span>
-                                                Final assessment decisions,
-                                                damage evaluations, and cost
-                                                determinations are made by
-                                                experienced professionals
+                                                A qualified assessor reviews and approves every photo-based estimate
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-2">
                                             <CheckCircle className="w-4 h-4 text-green-400 mt-1 flex-shrink-0" />
                                             <span>
-                                                AI technology serves as an
-                                                assistive tool to enhance
-                                                efficiency and consistency, not
-                                                as a replacement for human
-                                                expertise
+                                                A qualified assessor reviews every report before release
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-2">
                                             <CheckCircle className="w-4 h-4 text-green-400 mt-1 flex-shrink-0" />
                                             <span>
-                                                Qualified assessors verify all
-                                                AI-generated content for
-                                                accuracy and appropriateness
-                                                before report finalization
+                                                No decision about a claim is made by software alone
                                             </span>
                                         </li>
                                     </ul>
@@ -579,20 +446,16 @@ export default function CrashifyAbout() {
                                         </h4>
                                         <ul className="space-y-1 text-sm text-slate-400">
                                             <li>
-                                                • Every assessment undergoes
-                                                professional review
+                                                • Photos, notes and reasons kept on every claim file
                                             </li>
                                             <li>
-                                                • AI-assisted content validated
-                                                against industry standards
+                                                • Claim records kept for 7 years after the claim closes
                                             </li>
                                             <li>
-                                                • Full responsibility and
-                                                accountability maintained
+                                                • Processes reviewed regularly
                                             </li>
                                             <li>
-                                                • Reports produced in accordance
-                                                with professional standards
+                                                • Professional indemnity insurance held; details on request
                                             </li>
                                         </ul>
                                     </div>
@@ -603,20 +466,16 @@ export default function CrashifyAbout() {
                                         </h4>
                                         <ul className="space-y-1 text-sm text-slate-400">
                                             <li>
-                                                • Data handled in accordance
-                                                with Privacy Policy
+                                                • Data handled as set out in our Privacy Policy
                                             </li>
                                             <li>
-                                                • AI processing through secure,
-                                                encrypted channels
+                                                • The Privacy Policy explains where AI software processes data
                                             </li>
                                             <li>
-                                                • Compliance with Australian
-                                                Privacy Principles
+                                                • We follow the Australian Privacy Principles
                                             </li>
                                             <li>
-                                                • Protection under Privacy Act
-                                                1988 (Cth)
+                                                • Privacy complaints to complaints@crashify.com.au
                                             </li>
                                         </ul>
                                     </div>
@@ -635,13 +494,12 @@ export default function CrashifyAbout() {
                                 </h3>
                             </div>
                             <p className="text-lg text-slate-300 leading-relaxed">
-                                When called upon to provide expert evidence in
-                                court proceedings, Crashify complies with
-                                applicable court rules including the Expert
-                                Witness Code of Conduct (Form 44A). Our
-                                assessors understand the distinct obligations
-                                and impartiality requirements when acting as
-                                expert witnesses.
+                                Expert reports follow the expert witness code of
+                                conduct of the relevant court. Our assessors
+                                understand their duty to the court and the need
+                                for impartiality. AI software drafts no part of
+                                an expert report prepared for a court or
+                                tribunal.
                             </p>
                         </div>
 
@@ -655,62 +513,21 @@ export default function CrashifyAbout() {
                                     Our Compliance Commitment
                                 </h3>
                             </div>
-                            <p className="text-lg text-slate-300 leading-relaxed mb-6">
-                                At Crashify, regulatory compliance isn&apos;t
-                                just about meeting minimum
-                                requirements—it&apos;s fundamental to how we
-                                operate. Our engineering-based approach to
-                                vehicle assessment naturally aligns with
-                                regulatory expectations for thoroughness,
-                                accuracy, and professional standards.
-                            </p>
-                            <p className="text-lg text-slate-300 leading-relaxed mb-6">
-                                We maintain detailed documentation, follow
-                                established protocols, and regularly review our
-                                processes to ensure ongoing compliance with all
-                                applicable regulations and industry standards.
-                            </p>
-                            <div className="p-6 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-xl border border-green-500/20">
-                                <h4 className="font-semibold text-slate-200 mb-4">
-                                    Key Compliance Principles:
-                                </h4>
-                                <div className="grid md:grid-cols-2 gap-3">
-                                    {[
-                                        'Transparent disclosure of all technology and methodologies used',
-                                        'Human oversight and professional accountability at all stages',
-                                        'Adherence to privacy legislation and data protection standards',
-                                        'Commitment to accuracy, integrity, and ethical conduct',
-                                        'Regular review and updates to maintain compliance standards',
-                                        'Professional indemnity insurance coverage appropriate to our operations',
-                                    ].map((principle, i) => (
-                                        <div
-                                            key={i}
-                                            className="flex items-start gap-2"
-                                        >
-                                            <CheckCircle className="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" />
-                                            <span className="text-sm text-slate-300">
-                                                {principle}
-                                            </span>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
-                            <p className="text-sm text-slate-400 mt-6 italic">
-                                This compliance framework is subject to regular
-                                review and updates to reflect changes in
-                                regulatory requirements, industry standards, and
-                                operational practices.
+                            <p className="text-lg text-slate-300 leading-relaxed">
+                                We are committed to accuracy, integrity and
+                                ethical conduct. We review our processes
+                                regularly and update this page when they change.
                             </p>
                         </div>
                     </div>
                 </div>
 
-                {/* Certified & Accredited */}
+                {/* Memberships and recognition */}
                 <div className="mb-20">
                     <div className="max-w-6xl mx-auto">
                         <div className="relative p-8 md:p-12 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-xl rounded-3xl border border-white/10 shadow-2xl">
                             <p className="text-slate-400 text-sm uppercase tracking-wider mb-8 sm:mb-10 text-center">
-                                Certified & Accredited
+                                Memberships and recognition
                             </p>
                             <div className="flex flex-wrap items-center justify-center gap-10 sm:gap-16 md:gap-20">
                                 {certifications.map(cert => (
@@ -724,6 +541,13 @@ export default function CrashifyAbout() {
                                     />
                                 ))}
                             </div>
+                            <p className="text-slate-400 text-sm text-center mt-8">
+                                Business Service Member, Underwriting Agencies
+                                Council · Finalist, Professional Services Firm
+                                of the Year, 2026 ANZIIF Australian Insurance
+                                Industry Awards · Assessor columnist, Paint
+                                &amp; Panel magazine
+                            </p>
                         </div>
                     </div>
                 </div>

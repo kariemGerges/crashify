@@ -34,7 +34,7 @@ function WhyChooseUs() {
         {
             title: 'Guaranteed 48-Hour Delivery',
             description:
-                'We take turnaround time seriously. Every assessment is completed and delivered within 48 hours, with automated notifications keeping all parties informed throughout the process.',
+                'Desktop reports within 2 business days of complete information. Onsite reports within 2 business days of the inspection. T&Cs apply.',
             icon: (
                 <svg
                     className="w-8 h-8"
@@ -54,7 +54,7 @@ function WhyChooseUs() {
         {
             title: 'Professional Coordination',
             description:
-                'Forget juggling multiple phone calls and emails. Crashify automatically notifies clients, vehicle owners, and repairers with all necessary information, ensuring everyone stays on the same page.',
+                'Forget juggling multiple phone calls and emails. We confirm your request within one business day and keep you informed until the report is delivered.',
             icon: (
                 <svg
                     className="w-8 h-8"

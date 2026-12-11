@@ -137,7 +137,7 @@ export default function ServicesPage() {
             title: 'Comprehensive Damage Assessment',
             subtitle: 'Damage Assessment',
             description:
-                'Our qualified assessors conduct thorough on-site vehicle damage evaluations using industry-standard methodologies. Each assessment includes detailed photography, precise measurements, and comprehensive reporting to ensure accurate cost estimates and fair outcomes for all parties.',
+                "Our qualified assessors evaluate vehicle damage onsite or from photos and documents. Each report includes photos, a line-by-line review of adjustments and a repair cost assessment.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -148,18 +148,18 @@ export default function ServicesPage() {
                 </svg>
             ),
             features: [
-                'On-site professional assessment within 24 hours',
+                'Onsite inspections Australia-wide',
                 'Detailed damage documentation with photos',
                 'Accurate repair cost estimates',
-                '48-hour report delivery guarantee',
-                'Insurance-compliant documentation',
+                '48-hour report delivery guarantee (T&Cs apply)',
+                'Documentation to your report format',
             ],
         },
         {
             title: 'Streamlined Booking & Coordination',
             subtitle: 'Booking',
             description:
-                'Skip the endless phone calls and email chains. Our smart booking platform handles all coordination automatically, ensuring every stakeholder receives timely notifications and updates throughout the assessment process.',
+                "Request an assessment online and we reply within one business day. We keep you informed until the report is delivered.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -170,9 +170,9 @@ export default function ServicesPage() {
                 </svg>
             ),
             features: [
-                '2-minute online booking process',
-                'Automated client, owner, and repairer notifications',
-                'Real-time booking confirmations',
+                'Online booking',
+                'Confirmation within one business day',
+                'Updates until the report is delivered',
                 'Seamless administrative workflow',
             ],
         },
@@ -180,7 +180,7 @@ export default function ServicesPage() {
             title: 'First Notification of Loss (FNOL) Services',
             subtitle: 'FNOL',
             description:
-                'Expedite your claims process with our efficient FNOL services. We coordinate immediate assessment scheduling, ensure all required documentation is captured, and deliver comprehensive initial reports within 48 hours—reducing claim cycle times and improving customer satisfaction.',
+                "By arrangement with claims administrators. We schedule the assessment quickly, collect the documents and deliver an initial report within 48 hours.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -202,7 +202,7 @@ export default function ServicesPage() {
             title: 'End-of-Lease Inspections',
             subtitle: 'End-of-Lease',
             description:
-                'Our meticulous end-of-lease inspections deliver accurate vehicle condition reports that ensure compliance with leasing agreements and prevent unexpected charges. Professional documentation protects both lessors and lessees.',
+                "By arrangement with claims administrators. We report the vehicle's condition at lease end, with photos of all damage and wear.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -221,10 +221,10 @@ export default function ServicesPage() {
             ],
         },
         {
-            title: 'Post-Repair Quality Inspection',
-            subtitle: 'Post-Repair',
+            title: 'Rectification Inspection (Insured)',
+            subtitle: 'Rectification',
             description:
-                'Ensure repairs meet Australian Standards with our thorough post-repair inspections. Our experienced assessors verify workmanship quality, parts compliance, and safety standards—providing confidence that vehicles are properly restored and road-ready.',
+                "We inspect an authorised repair when the insured raises concerns. We report whether it is acceptable and, if not, set out the rectification scope.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -235,18 +235,40 @@ export default function ServicesPage() {
                 </svg>
             ),
             features: [
-                'Comprehensive repair quality assessment',
-                'Australian Standards compliance check',
-                'Parts and materials verification',
-                'Safety system validation',
-                'Detailed completion reports',
+                'Inspection against the repair authority',
+                'Paint, panel gaps and parts check',
+                'Safety system and ADAS checks',
+                'Rectification scope where needed',
+                'Review of the rectification quote',
+            ],
+        },
+        {
+            title: 'Post-Repair Inspection (PRI)',
+            subtitle: 'Third Party',
+            description:
+                "For third party vehicles already repaired, we check the repairer's invoice against the vehicle and report the fair and reasonable cost.",
+            icon: (
+                <svg
+                    className="w-full h-full"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                >
+                    <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z" />
+                </svg>
+            ),
+            features: [
+                'Invoice checked against the repaired vehicle',
+                'Work done and parts fitted confirmed',
+                'Damage consistent with the accident',
+                'Pre-existing or unrelated damage identified',
+                'Fair and reasonable figure, with reasons line by line',
             ],
         },
         {
             title: 'Total Loss Evaluation',
             subtitle: 'Total Loss',
             description:
-                'Our experienced assessors provide accurate total loss valuations using current market data, vehicle condition analysis, and industry-standard methodologies. We facilitate clear communication and fair resolution between insurers, owners, and claimants.',
+                "We assess repair cost against market value and report the pre-accident value. We lodge the written-off vehicle notice when you instruct.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -262,13 +284,14 @@ export default function ServicesPage() {
                 'Salvage value determination',
                 'Comprehensive documentation for claims',
                 'Independent, unbiased reporting',
+                'WOVR lodgement in the relevant state or territory when you instruct',
             ],
         },
         {
             title: 'Third-Party Repair Cost Analysis',
             subtitle: 'Third-Party Repair',
             description:
-                'We conduct thorough comparisons of third-party repair estimates, identifying discrepancies and ensuring fair pricing. Our detailed analysis provides transparency in negotiations and protects against inflated repair costs.',
+                "We review third party repair quotes line by line. Every adjustment carries a recorded reason, so the figure stands up in negotiation.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -280,18 +303,17 @@ export default function ServicesPage() {
             ),
             features: [
                 'Line-by-line estimate review',
-                'Market rate comparison',
+                'A recorded reason for every adjustment',
                 'Parts pricing verification',
-                'Labour hour validation',
                 'Professional recommendations',
-                'Expert witness',
+                'Expert reports, by agreement',
             ],
         },
         {
             title: 'Multi-Vehicle Specialization',
             subtitle: 'Specialization',
             description:
-                'From passenger cars to heavy commercial vehicles, caravans to motorcycles—we provide professional assessment services across the full spectrum of vehicle types, ensuring comprehensive coverage for all your assessment needs.',
+                "From passenger cars to heavy machinery, we assess the full range of vehicle types.",
             icon: (
                 <svg
                     className="w-full h-full"
@@ -356,7 +378,7 @@ export default function ServicesPage() {
                     <div className="text-center animate-fade-in">
                         <div className="inline-block mb-6 px-6 py-2 bg-red-600/20 border border-red-600/30 rounded-full">
                             <span className="text-red-400 font-semibold">
-                                AI-Powered Solutions
+                                Assessor-Reviewed Reports
                             </span>
                         </div>
                         <h1 className="text-6xl md:text-7xl font-bold text-white mb-6">
@@ -514,9 +536,10 @@ export default function ServicesPage() {
                             Ready to Transform Your Assessment Process?
                         </h2>
                         <p className="text-xl text-red-100 mb-8 max-w-2xl mx-auto">
-                            Experience the precision and efficiency of
-                            AI-powered vehicle assessments. Get in touch with
-                            our team today.
+                            Experience assessor-reviewed vehicle assessments,
+                            with AI software that drafts damage descriptions
+                            and prepares photo-based estimates. Get in touch
+                            with our team today.
                         </p>
                         <Link
                             href="/pages/contact"

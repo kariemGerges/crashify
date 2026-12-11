@@ -6,7 +6,7 @@ export default function HowItWorks() {
             number: '01',
             title: 'Online Booking (2 minutes)',
             description:
-                'Complete our smart booking form with vehicle details, location, and required services. Upload necessary documents securely.',
+                'Request an assessment online with the vehicle details, location and the service you need. We reply within one business day.',
             image: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80',
             icon: (
                 <svg
@@ -26,9 +26,9 @@ export default function HowItWorks() {
         },
         {
             number: '02',
-            title: 'Automated Coordination',
+            title: 'We Confirm',
             description:
-                'Our system immediately notifies all relevant parties - clients, vehicle owners, and repairers - with confirmation details and next steps. No manual follow-ups needed.',
+                'We acknowledge your request and tell you if anything is missing, such as the repair quote or photos.',
             image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80',
             icon: (
                 <svg
@@ -72,7 +72,7 @@ export default function HowItWorks() {
             number: '04',
             title: 'Report Delivery & Invoice',
             description:
-                'Comprehensive assessment reports with detailed pricing breakdowns are delivered to all parties within 48 hours.',
+                'Comprehensive assessment reports with a line-by-line breakdown are delivered within 48 hours.',
             image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80',
             icon: (
                 <svg

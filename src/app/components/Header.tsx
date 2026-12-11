@@ -9,7 +9,6 @@ const navLinks = [
     { href: '/pages/blog', label: 'Blog' },
     { href: '/pages/about', label: 'About' },
     { href: '/pages/contact', label: 'Contact' },
-    { href: '/pages/admin', label: 'Login' },
 ];
 
 export default function Header() {
