@@ -4,12 +4,12 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
     title: "Terms and Conditions | Crashify",
     description:
-        "Terms and conditions for Crashify's motor vehicle assessing services.",
+        "Terms and conditions for Crashify's motor vehicle assessing services: instructions, turnaround, use of AI software, reports, payment and liability.",
     alternates: { canonical: '/pages/terms' },
     openGraph: {
         title: "Terms and Conditions | Crashify",
         description:
-            "Terms and conditions for Crashify's motor vehicle assessing services.",
+            "Terms and conditions for Crashify's motor vehicle assessing services: instructions, turnaround, use of AI software, reports, payment and liability.",
         url: '/pages/terms',
         images: [
             {

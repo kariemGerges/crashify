@@ -450,7 +450,7 @@ export function CICOPDashboardContent({
                             href={`/pages/cicop/browse${embedded ? '?from=admin' : ''}`}
                             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-gray-800 hover:bg-gray-700 border border-gray-700 text-white font-medium text-sm transition-all duration-200 active:scale-[0.98]"
                         >
-                            Browse ({kpiData?.total ?? '—'})
+                            Browse ({kpiData?.total ?? '-'})
                         </Link>
                         <Link
                             href={`/pages/cicop/email-monitor${embedded ? '?from=admin' : ''}`}
@@ -1016,7 +1016,7 @@ function ExecutiveWorkspace({
                                 </div>
                             ) : (
                                 <div className="text-center text-gray-500 py-6 text-sm">
-                                    — Coming soon
+                                    Coming soon
                                 </div>
                             )
                         }

@@ -34,7 +34,7 @@ export default function ServicesPage() {
     //         title: 'First Notice of Loss (FNOL) Processing',
     //         subtitle: 'Streamlined Claims Management',
     //         description:
-    //             'Expedite your claims process with our FNOL services, which utilize AI to streamline claim initiation, reduce cycle times, and boost customer satisfaction—all with no human oversight.',
+    //             'Expedite your claims process with our FNOL services, which utilize AI to streamline claim initiation, reduce cycle times, and boost customer satisfaction, all with no human oversight.',
     //         icon: (
     //             <svg
     //                 className="w-full h-full"
@@ -173,7 +173,7 @@ export default function ServicesPage() {
                 'Online booking',
                 'Confirmation within one business day',
                 'Updates until the report is delivered',
-                'Seamless administrative workflow',
+                'Simple administrative workflow',
             ],
         },
         {
@@ -388,7 +388,7 @@ export default function ServicesPage() {
                             </span>
                         </h1>
                         <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-                            Expert assessors, streamlined booking, guaranteed
+                            Expert assessors, simple booking, guaranteed
                             turnaround. Experience professional vehicle
                             assessment services backed by smart coordination.
                         </p>

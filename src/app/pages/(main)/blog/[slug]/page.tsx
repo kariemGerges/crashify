@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { getArticleSlug } from '@/app/actions/getArticleSlug';
 import type { ArticleContentBlock } from '@/server/types/article';
+import { searchTitleForArticle } from '@/server/content/articles';
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -25,10 +27,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         const article = await getArticleSlug(slug);
         const description =
             article.summary ??
-            `${article.title}. An article by ${article.author.name}, Crashify.`;
+            `${article.title}. An article from Crashify on motor vehicle damage assessment, repair costs and claims.`;
         const path = `/pages/blog/${encodeURIComponent(article.slug)}`;
         return {
-            title: `${article.title} | Crashify`,
+            title: searchTitleForArticle(article.title),
             description,
             alternates: { canonical: path },
             openGraph: {
@@ -56,7 +58,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function ArticleDetailPage({ params }: PageProps) {
     // Fetch the article data based on the slug
     const slug = await readSlug(params);
-    const article = await getArticleSlug(slug);
+    // A missing article shows the "not found" page, not a server error.
+    const article = await getArticleSlug(slug).catch((error: unknown) => {
+        if (error instanceof Error && error.message === 'Article not found') {
+            notFound();
+        }
+        throw error;
+    });
 
 
     // function for reading time

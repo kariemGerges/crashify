@@ -6,7 +6,8 @@ export const revalidate = 3600; // Revalidate every hour
 
 export const metadata = {
     title: 'Blog | Crashify Motor Vehicle Assessing',
-    description: 'Articles from Crashify on motor vehicle damage assessment.',
+    description: 
+        'Articles by motor vehicle assessor Fady Tadros on collision repair costs, total losses, EV repairs, ADAS calibration and insurance claims in Australia.',
     alternates: { canonical: '/pages/blog' },
 };
 
@@ -60,6 +61,7 @@ export default async function Page(){
 
                                 {/* Content - Better mobile spacing */}
                                 <div className="p-5 sm:p-6">
+                                    {article.author.followers > 0 && (
                                     <div className="flex items-center justify-between mb-3 gap-2">
                                         <span className="text-xs font-black text-red-600 uppercase tracking-wider truncate">
                                             {/* {article.slug} */} Followers
@@ -68,14 +70,17 @@ export default async function Page(){
                                             {article.author.followers}
                                         </span>
                                     </div>
+                                    )}
 
                                     <h3 className="text-xl sm:text-2xl font-black mb-3 group-hover:text-red-600 transition-colors leading-tight line-clamp-2">
                                         {article.title}
                                     </h3>
 
-                                    <p className="text-sm sm:text-base text-gray-400 mb-4 leading-relaxed line-clamp-3">
-                                        {article.slug}
-                                    </p>
+                                    {article.summary && (
+                                        <p className="text-sm sm:text-base text-gray-400 mb-4 leading-relaxed line-clamp-3">
+                                            {article.summary}
+                                        </p>
+                                    )}
 
                                     <div className="flex items-center justify-between pt-4 border-t border-zinc-800">
                                         <div className="min-w-0 flex-1">

@@ -4,12 +4,12 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
     title: 'Cookie Policy | Crashify',
     description:
-        'The cookies used on www.crashify.com.au.',
+        'The cookies used on www.crashify.com.au. Crashify sets no advertising, analytics or tracking cookies. The only cookies are for security and staff sign-in.',
     alternates: { canonical: '/pages/cookies' },
     openGraph: {
         title: 'Cookie Policy | Crashify',
         description:
-            'The cookies used on www.crashify.com.au.',
+            'The cookies used on www.crashify.com.au. Crashify sets no advertising, analytics or tracking cookies. The only cookies are for security and staff sign-in.',
         url: '/pages/cookies',
         images: [
             {

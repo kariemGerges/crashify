@@ -1,12 +1,12 @@
 export const metadata = {
     title: 'Privacy Policy | Crashify',
     description:
-        'How Crashify collects, uses and protects personal information.',
+        'How Crashify Pty Ltd collects, uses, stores and protects personal information in motor vehicle assessing, including our use of AI software and your rights.',
     alternates: { canonical: '/pages/privacy' },
     openGraph: {
         title: 'Privacy Policy | Crashify',
         description:
-            'How Crashify collects, uses and protects personal information.',
+            'How Crashify Pty Ltd collects, uses, stores and protects personal information in motor vehicle assessing, including our use of AI software and your rights.',
         url: '/pages/privacy',
         images: [
             {
@@ -330,7 +330,7 @@ export default function PrivacyPolicy() {
             {/* Footer */}
             <footer className="bg-zinc-950 border-t border-red-900 mt-12 sm:mt-16">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 text-center text-gray-500 text-sm">
-                    <p>&copy; 2025 Crashify. All rights reserved.</p>
+                    <p>&copy; 2026 Crashify. All rights reserved.</p>
                 </div>
             </footer>
         </div>

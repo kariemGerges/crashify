@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /pages/admin
+Disallow: /pages/claims
+Disallow: /pages/cicop
 
 Sitemap: https://www.crashify.com.au/sitemap.xml

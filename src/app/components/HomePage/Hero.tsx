@@ -198,7 +198,7 @@ export default function CrashifyHero() {
                             assessment process. AI software drafts damage
                             descriptions and prepares AI photo-based repair estimates,
                             and a qualified assessor reviews every report.
-                            Our streamlined booking
+                            Our booking
                             system eliminates delays, reduces administrative
                             overhead, and ensures consistent 48-hour report
                             delivery. No more chasing quotes, managing

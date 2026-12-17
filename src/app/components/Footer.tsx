@@ -45,9 +45,18 @@ export default function Footer() {
         {
             href: 'https://www.linkedin.com/company/crashify/posts/?feedView=all',
             icon: Linkedin,
+            label: 'Crashify on LinkedIn',
         },
-        { href: 'https://x.com/crashifyau?s=21', icon: X },
-        { href: 'https://www.youtube.com/watch?v=09z270QoPGg', icon: Youtube },
+        {
+            href: 'https://x.com/crashifyau?s=21',
+            icon: X,
+            label: 'Crashify on X',
+        },
+        {
+            href: 'https://www.youtube.com/@CrashifyPtyLtd',
+            icon: Youtube,
+            label: 'Crashify on YouTube',
+        },
     ];
 
     const bottomLinks = [
@@ -88,6 +97,7 @@ export default function Footer() {
                                     href={link.href}
                                     target="_blank"
                                     rel="noopener noreferrer"
+                                    aria-label={link.label}
                                     className="w-10 h-10 rounded-full bg-gray-800/50 hover:bg-red-600/20 border border-gray-700/50 hover:border-red-500/50 flex items-center justify-center text-gray-400 hover:text-red-400 transition-all duration-300"
                                 >
                                     <link.icon size={18} />

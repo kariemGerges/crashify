@@ -11,7 +11,7 @@ export default function CookiesPolicyPage() {
         {
             title: 'Types of Cookies We Use',
             content:
-                'Our public pages set no cookies. We use only strictly necessary cookies, and only on our staff sign-in page. We do not use analytics, functional, performance or advertising cookies.',
+                'We set no cookies of our own on our public pages. We use only strictly necessary cookies, and only on our staff sign-in page. We do not use analytics, functional, performance or advertising cookies.',
         },
         {
             title: 'Essential Cookies',
@@ -97,7 +97,7 @@ export default function CookiesPolicyPage() {
                         </svg>
                     </div>
                     <h1 className="text-5xl font-bold text-white mb-4">
-                        Cookies Policy
+                        Cookie Policy
                     </h1>
                     <p className="text-xl text-gray-400 mb-2">
                         Crashify Pty Ltd

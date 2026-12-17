@@ -72,7 +72,7 @@ function WhyChooseUs() {
             ),
         },
         {
-            title: 'Streamlined Workflow',
+            title: 'Simple Workflow',
             description:
                 'From initial booking to final invoice, every step is automated. Your team saves hours of administrative work while maintaining professional service standards.',
             icon: (

@@ -1,5 +1,12 @@
 // app/sitemap.xml/route.ts
 
+import dbConnect from '@/server/config/mongoDb';
+import Article from '@/server/models/Article';
+import {
+    fileArticleSummaries,
+    olderDatabaseArticles,
+} from '@/server/content/articles';
+
 const BASE_URL = 'https://www.crashify.com.au';
 
 // Static core pages
@@ -14,13 +21,35 @@ const staticPages = [
     { path: '/pages/cookies', priority: 0.4, lastmod: '2026-12-12' },
 ];
 
+// Every article on the blog: the database articles plus the articles kept as files.
 async function fetchPosts() {
-    // Best: replace this with your actual posts API or CMS endpoint
-    // Example: return await fetch("https://crashify.com.au/api/posts").then(r=>r.json());
-    // For now, placeholder posts:
-    // No placeholder posts: only real pages are listed.
-    const posts: { slug: string; lastmod?: string }[] = [];
-    return posts;
+    const dates = new Map<string, string>();
+    for (const article of olderDatabaseArticles) {
+        dates.set(article.slug, article.publicationDate);
+    }
+    for (const article of fileArticleSummaries()) {
+        dates.set(article.slug, String(article.publicationDate).slice(0, 10));
+    }
+    try {
+        await dbConnect();
+        const stored = await Article.find({})
+            .select('slug publicationDate')
+            .lean()
+            .limit(200);
+        for (const article of stored) {
+            dates.set(
+                article.slug,
+                new Date(article.publicationDate).toISOString().slice(0, 10)
+            );
+        }
+    } catch {
+        // If the database cannot be read, the sitemap still lists the file articles
+        // and the older articles named above.
+    }
+    return [...dates].map(([slug, lastmod]) => ({
+        slug: encodeURIComponent(slug),
+        lastmod,
+    }));
 }
 
 function buildUrl({

@@ -159,9 +159,9 @@ export default function CrashifyAbout() {
                     <p className="text-2xl md:text-3xl font-light text-slate-300 mb-8 max-w-3xl mx-auto">
                         Where{' '}
                         <span className="text-cyan-400 font-semibold">
-                            Smart automation
+                            smart automation
                         </span>{' '}
-                        Meets{' '}
+                        meets{' '}
                         <span className="text-amber-500 font-semibold">
                             human expertise
                         </span>

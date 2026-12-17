@@ -336,7 +336,7 @@ export default function TermsOfServicePage() {
                                 </div>
                             </a>
                             <a
-                                href="tel:+61426000910"
+                                href="tel:1300655106"
                                 className="flex items-center gap-3 bg-black p-4 rounded-lg border border-zinc-800 hover:border-red-600 transition-all duration-300 group"
                             >
                                 <svg

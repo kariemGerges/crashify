@@ -5,6 +5,7 @@ type ArticlePreview = Pick<
     'slug' | 'title' | 'publicationDate' | 'author'
 > & {
     _id: string;
+    summary?: string;
 };
 
 export async function getArticles(): Promise<ArticlePreview[]> {
